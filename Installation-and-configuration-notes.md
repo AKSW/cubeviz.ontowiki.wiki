@@ -9,3 +9,7 @@ Important: Ensure that you are the owner of the "cubeviz" folder in the extensio
 
 **Configuration: options and uris**
 
+In the default.ini all configurable options of the component can be accessed and adapted. Just search for the option key you are interested in and change the corresponding value. After saving the file the changes will be applied for any action call to CubeViz.
+
+
+
