@@ -7,7 +7,7 @@ After you have prepared a running OntoWiki instance, download the "cubeviz" dire
 Important: Ensure that you are the owner of the "cubeviz" folder in the extensions directory and have granted read and write rights for this location. Then the component will be correctly processed by the OntoWiki. 
 
 
-**Configuration: options and uris**
+**Configuration: options and element uris**
 
 In the default.ini all configurable options of the component can be accessed and adapted. Just search for the option key you are interested in and change the corresponding value. After saving the file the changes will be applied for any action call to CubeViz.
 
