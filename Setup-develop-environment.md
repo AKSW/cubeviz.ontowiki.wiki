@@ -1,4 +1,4 @@
-## Test environment
+## Setup Test environment
 
 To set it up, open your terminal, go to extensions/cubeviz folder and execute:
 
