@@ -4,4 +4,4 @@
 + Switch to extensions folder  
 `cd ow_cubeviz/extensions`     
 + Load and install CubeViz component   
-`git clone git@github.com:AKSW/cubeviz.ontowiki.git && git checkout version2`
+`git clone git@github.com:AKSW/cubeviz.ontowiki.git cubeviz && cd cubeviz && git checkout version2`
