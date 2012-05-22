@@ -1,1 +1,1 @@
-+ [Repository layout][Repository-layout]
++ [Repository layout](Repository-layout)
