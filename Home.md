@@ -4,6 +4,6 @@ CubeViz is an extension for the OntoWiki framework enabling you to explore, visu
 
 The following documentation in the wiki may assist you in installing, using and extending CubeViz:
 
-* [Installation/configuration](Installation-and-configuration-notes)
-* [Developer entrance](Developer-entrance)
-* [Usage / FAQ](Use-and-FAQ)
+* [Installation/configuration](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-configuration-notes)
+* [Developer entrance](https://github.com/AKSW/cubeviz.ontowiki/wiki/Developer-entrance)
+* [Usage / FAQ](https://github.com/AKSW/cubeviz.ontowiki/wiki/Use-and-FAQ)
