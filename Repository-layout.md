@@ -1,7 +1,7 @@
 ## Branch: master
 Master branch should be used only for latest stable version
 
-## Branch: version2 (current development version)
+## Branch: version2 (latest development version)
 This is the latest development version
 
 ## Branch: version1
