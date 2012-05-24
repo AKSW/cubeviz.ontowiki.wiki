@@ -1,0 +1,1 @@
+![Architecture of version1 as of 24th of May.](http://dl.dropbox.com/u/4882345/Architecture.svg)
