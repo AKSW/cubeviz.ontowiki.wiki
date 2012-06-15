@@ -29,6 +29,3 @@ Used for data transformation, received from the back-end.
 
 ## org/aksw/CubeViz/Module/Ajax.js
 Contain AJAX requests to the backend.
-
-## Workflow for receiving data by the application via AJAX calls
-CubeVizModule.js -> Backend -> Ajax.js -> Adapter.js -> Main.js
