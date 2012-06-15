@@ -2,4 +2,4 @@
 + [Repository layout](Repository-layout)
 + [Folder layout](Folder-layout)
 * [Architecture](CubeViz-Architecture)
-* [JavaScript-Architecture](JavaScript-Architecture-(application-workflow))
+* [JavaScript-Architecture](JavaScript-Architecture-(application-workflow)\)
