@@ -5,6 +5,8 @@ Select appropriate "Knowledge base" from OW -> CubeViz Module is loaded -> Workf
 ## Workflow for Select Data*
 Select DataStructure -> Select DataSet -> Select Dimensions and Measures -> for each dimension select dimension components -> define options for Dimensions and Measures (if not - default will be used)
 
+If DSD is defined - all of the defined dimensions and measures should be selected (we can select it programmatically and just let user select components).
+
 ## Workflow for receiving data by the application via AJAX calls
 CubeVizModule.js -> Backend -> Ajax.js -> Adapter.js -> Main.js
 
