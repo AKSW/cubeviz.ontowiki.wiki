@@ -1,20 +1,20 @@
-Main files, involved into the JS code execution:
-├── static
-│   ├── javascript
-│   │   ├── frontend
-│   │   │   ├── CubeVizInterface.js
-│   │   │   ├── CubeVizModule.js
-│   │   │   └── org
-│   │   │       └── aksw
-│   │   │           └── CubeViz
-│   │   │               └── Module
-│   │   │                   ├── Adapter.js
-│   │   │                   ├── Ajax.js
-│   │   │                   └── Main.js
-│   ├── pages
-│   │   └── CubeVizModule.phtml
-│   └── templates
-│       └── CubeVizModuleTemplates.phtml
+Main files, involved into the JS code execution:     
+├── static      
+│   ├── javascript     
+│   │   ├── frontend     
+│   │   │   ├── CubeVizInterface.js     
+│   │   │   ├── CubeVizModule.js      
+│   │   │   └── org      
+│   │   │       └── aksw      
+│   │   │           └── CubeViz      
+│   │   │               └── Module      
+│   │   │                   ├── Adapter.js       
+│   │   │                   ├── Ajax.js       
+│   │   │                   └── Main.js       
+│   ├── pages       
+│   │   └── CubeVizModule.phtml       
+│   └── templates      
+│       └── CubeVizModuleTemplates.phtml        
 
 First OW renders CubeVizModuleTemplates.phtml. All libraries and main module js file are included inside this .phtml file. The main script file for the CubeViz Data Selection Module is CubeVizModule.js.
 ## CubeVizModule.js 
@@ -29,3 +29,6 @@ Used for data transformation, received from the back-end.
 
 ## org/aksw/CubeViz/Module/Ajax.js
 Contain AJAX requests to the backend.
+
+## Workflow for receiving data by the application via AJAX calls
+CubeVizModule.js -> Backend -> Ajax.js -> Adapter.js -> Main.js
