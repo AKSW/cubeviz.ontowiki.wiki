@@ -2,6 +2,11 @@ Welcome to the CubeViz component!
 
 CubeViz is an extension for the OntoWiki framework enabling you to explore, visualize and examine the data and data statements of large statistical knowledge bases called "DataCubes". 
 
+You can subscribe to our mailing lists (google groups):      
+cubeviz-dev@googlegroups.com - [CubeViz-dev](https://groups.google.com/forum/#!forum/cubeviz-dev)      
+cubeviz-discuss@googlegroups.com - [CubeViz-discuss](https://groups.google.com/forum/#!forum/cubeviz-discuss)      
+
+
 The following documentation in the wiki may assist you in installing, using and extending CubeViz:
 
 * [Installation/configuration](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-configuration-notes)
