@@ -9,6 +9,7 @@ cubeviz-discuss@googlegroups.com - [CubeViz-discuss](https://groups.google.com/f
 
 The following documentation in the wiki may assist you in installing, using and extending CubeViz:
 
+* [Hello, World! example](https://github.com/AKSW/cubeviz.ontowiki/wiki/Hello,-World!)
 * [Installation/configuration](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-configuration-notes)
 * [Developer entrance](https://github.com/AKSW/cubeviz.ontowiki/wiki/Developer-entrance)
 * [Usage / FAQ](https://github.com/AKSW/cubeviz.ontowiki/wiki/Use-and-FAQ)
