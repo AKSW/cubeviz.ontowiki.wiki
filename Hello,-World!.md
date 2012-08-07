@@ -127,3 +127,15 @@ Line 1: we set database to the virtuoso. On lines 3-5 we configure DSN as VOS an
 On how to setup and test Virtuoso and ODBC, please, read:     
 https://github.com/AKSW/OntoWiki/wiki/VirtuosoBackend       
 http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/IODBCPHPHOWTO
+
+After these steps OW should be able to load and work properly.
+
+# Installing CubeViz
+go to extensions folder, clone cubeviz there and switch to version2:
+```
+ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld/extensions$ git clone https://github.com/AKSW/cubeviz.ontowiki cubeviz
+ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld/extensions/cubeviz$ git checkout version2
+```
+Check if the extension enabled in the default.ini file.
+
+# Loading sample data to the Virtuoso
