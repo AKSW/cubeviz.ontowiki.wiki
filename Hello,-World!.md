@@ -141,3 +141,18 @@ Check if the extension enabled in the default.ini file.
 # Loading sample data to the Virtuoso
 To load data in the virtuoso triple store we will use virtload.sh script.       
 * [virtload.sh @ aksw-commons] (http://code.google.com/p/aksw-commons/source/browse/scripts/virtuoso/virtload.sh?r=6e797f18f2487a3f9d95a1d1d02d4b060a1d0de1)
+* [virtload.sh @ my dropbox folder] (http://dl.dropbox.com/u/4882345/Projects/CubeViz/virtload.sh)
+* [Sample dataset] (http://dl.dropbox.com/u/4882345/Projects/CubeViz/scoreboard.tar.gz)
+To load dataset into your virtuoso triple store use the next command:
+```
+. virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba
+```
+
+Setting permissions for the links folder:
+```
+ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld/extensions/cubeviz/data/links/local$ chmod 777 http...data.lod2.eu.scoreboard./
+```
+Important: the folder for scoreboard dataset is already exists (http...data.lod2.eu.scoreboard.), but if you want to import different dataset you have to create the folder yourself (: and / symbols should be replaced with .)
+
+# Test
+Open your OW in the browser and choose the http://data.lod2.eu/scoreboard/ dataset. A "Data Selection" module should appear on the right side. Select data and click on the button. You should see some charts on your screen. 
