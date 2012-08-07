@@ -52,16 +52,18 @@ Important:
 every vhost should be added to the /etc/hosts or {windows}/system32/drivers/etc/hosts      
 you should enable alias mod for apache `sudo a2enmod alias`       
 set the appropriate permissions for the /var/local/ontowiki-test.vhost.tld folder. Important to set chown to your user. Mine are:      
+
 ``` 
 drwxr-sr-x  2 ivan staff 4096 Jul 11 15:06 default.vhost.tld
 drwxr-sr-x 10 ivan staff 4096 Aug  6 12:45 ontowiki-odp.vhost.tld
 drwxr-sr-x  2 ivan staff 4096 Aug  7 11:02 ontowiki-test.vhost.tld
 drwxr-sr-x  8 ivan staff 4096 Aug  6 15:28 ontowiki.vhost.tld
-drwxr-sr-x 14 ivan staff 4096 Aug  6 11:56 slidewiki.vhost.tld
-```  
+drwxr-sr-x 14 ivan staff 4096 Aug  6 11:56 slidewiki.vhost.tld      
+```
+
 # Installing OntoWiki
 Right now I am in the ontowiki-test site folder:      
-`ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld$ `         
+`ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld$`         
 Clone OntoWiki in this folder:      
 `git clone https://github.com/AKSW/OntoWiki.git ./`        
 It is important to work on the stable version as we are interested in using (or developing) CubeViz, but not the OntoWiki itself. Make sure, that you are on the master branch:       
