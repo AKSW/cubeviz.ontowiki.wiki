@@ -139,3 +139,5 @@ ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld/extensions/cubeviz$ 
 Check if the extension enabled in the default.ini file.
 
 # Loading sample data to the Virtuoso
+To load data in the virtuoso triple store we will use virtload.sh script.       
+* [virtload.sh @ aksw-commons] (http://code.google.com/p/aksw-commons/source/browse/scripts/virtuoso/virtload.sh?r=6e797f18f2487a3f9d95a1d1d02d4b060a1d0de1)
