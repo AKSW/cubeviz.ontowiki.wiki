@@ -94,3 +94,36 @@ Unable to fetch in submodule path 'libraries/Erfurt'
 make: *** [submodules] Error 1
 ```
 It will fail, because you do not have permissions to the AKSW git through SSH (I have one, but now I suppose that I do not). But it is not a problem. Go to the libraries folder:      
+```
+cd libraries
+rm -R Erfurt/
+rm -R RDFauthor/
+git clone https://github.com/AKSW/Erfurt.git
+git clone https://github.com/AKSW/RDFauthor.git
+```
+Then you have to go the Erfurt folder and switch it to the master branch:
+```
+cd Erfurt/
+git checkout master
+```
+If you will try to load OW now - you will have notification about that config.ini is not found. Go to the root OW folder and create config.ini file:
+```
+ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld$ cp config.ini-dist config.ini
+ivan@ivan-Latitude-E6520:/var/local/ontowiki-test.vhost.tld$ geany config.ini
+```
+I will use virtuoso configuration for OntoWiki. You have to edit next lines:
+```
+1. store.backend           = virtuoso             ; zenddb, virtuoso, arc, comparer
+2. 
+3. store.virtuoso.dsn         = VOS
+4. store.virtuoso.username    = "dba"
+5. store.virtuoso.password    = "dba"
+6. 
+7. cache.enable       = false
+8. cache.query.enable = false
+9. debug = true
+```
+Line 1: we set database to the virtuoso. On lines 3-5 we configure DSN as VOS and set username and password for accessing virtuoso. Lines 7-8 disable caching of the OntoWiki. Cache must be disabled, otherwise CubeViz won't work (as of 07.09.2012). Line 9: add this to the end of the file; it will give you error message if something will go wrong.        
+On how to setup and test Virtuoso and ODBC, please, read:     
+https://github.com/AKSW/OntoWiki/wiki/VirtuosoBackend       
+http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/IODBCPHPHOWTO
