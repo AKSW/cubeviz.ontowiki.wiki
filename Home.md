@@ -13,3 +13,4 @@ The following documentation in the wiki may assist you in installing, using and 
 * [Installation/configuration](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-configuration-notes)
 * [Developer entrance](https://github.com/AKSW/cubeviz.ontowiki/wiki/Developer-entrance)
 * [Usage / FAQ](https://github.com/AKSW/cubeviz.ontowiki/wiki/Use-and-FAQ)
+* [Known Issues](https://github.com/AKSW/cubeviz.ontowiki/wiki/Known-Issues)
