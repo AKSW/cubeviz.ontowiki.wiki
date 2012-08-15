@@ -69,7 +69,7 @@ Clone OntoWiki in this folder:
 It is important to work on the stable version as we are interested in using (or developing) CubeViz, but not the OntoWiki itself. Make sure, that you are on the master branch:       
 `git status`     
 `# On branch develop`     
-Switch to the master branch:    
+Switch to the master branch (not necessary):    
 `git checkout master`     
 `Switched to a new branch 'master'`      
 Then run the make install command:     
@@ -104,7 +104,8 @@ git clone https://github.com/AKSW/RDFauthor.git
 Then you have to go the Erfurt folder and switch it to the master branch:
 ```
 cd Erfurt/
-git checkout master
+git checkout master **(not necessary)**
+**Use Erfurt 'master' only with OW 'master' OR Erfurt 'develop' with OW 'develop'**
 ```
 If you will try to load OW now - you will have notification about that config.ini is not found. Go to the root OW folder and create config.ini file:
 ```
