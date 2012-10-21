@@ -159,4 +159,4 @@ sh virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba
 ```
 
 # Test
-Open your OntoWiki in the browser and choose the http://data.lod2.eu/scoreboard/ dataset. A "Data Selection" module should appear on the right side. Select data and click on the button. You should see some charts on your screen. 
+Open your OntoWiki via http://ontowiki-test.vhost.tld/ in the browser and choose the http://data.lod2.eu/scoreboard/ dataset in the left menu. A "Data Selection" module should appear on the right side. Select data and click on the button. You should see some charts on your screen. 
