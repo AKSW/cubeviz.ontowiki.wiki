@@ -169,7 +169,7 @@ You can use an existing knowledge base or use our sample dataset. To load data s
 * [virtload.sh @ aksw-commons] (http://code.google.com/p/aksw-commons/source/browse/scripts/virtuoso/virtload.sh?r=6e797f18f2487a3f9d95a1d1d02d4b060a1d0de1)
 * [Sample dataset] (http://dl.dropbox.com/u/4882345/Projects/CubeViz/scoreboard.tar.gz) (**unzip** it after download!)
 
-To load dataset into your virtuoso triple store use previously loaded **virtuload.sh** and (unzipped) **scoreboard.tar.gz**:
+To load dataset into your virtuoso triple store use previously loaded **virtuload.sh** and (unzipped) **scoreboard.tar.gz**. (adapt the last 2 parameters **dba** and **dba**, if your login data for Virtuoso differs):
 
 `sh virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba`
 
