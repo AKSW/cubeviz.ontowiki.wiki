@@ -1,4 +1,4 @@
-The following documentation in the wiki may assist you in installing, using and extending CubeViz:
+The following documentation in the wiki will assist you in installing, using and extending CubeViz.
 
 ## Installation and Setup
 
