@@ -25,4 +25,4 @@ You are one step away from finished the installation. Only execute ...
 
 .. and now, enjoy CubeViz! **:)**
 
-**Now** you can go further and (read introductions)[Introductions-for-first-steps] about the first steps with CubeViz.
+**Now** you can go further and [read introductions](Introductions-for-first-steps) about the first steps with CubeViz.
