@@ -1,11 +1,17 @@
 ## Branch: master
-Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version.
+Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version. This includes functionality- and browser tests. 
 
 ## Branch: develop
 This is the latest development version. It is (not fully!) tested, but contains cutting edge stuff. Would like to play around with new hot features, than use this version.
 
-## Branch: refactoredPrototype (outdated!)
-Backup of the version from Open Data Portal project, Maintenance of this version 
+## Outdated branches
 
-## Branch: serverSidePrototype (outdated!)
+These branches are only for the history-books. There is **no** further development in here.
+
+**Branch: refactoredPrototype**
+
+Backup of the version from Open Data Portal project
+
+**Branch: serverSidePrototype**
+
 Backup of the version from Tom-Michael Hesse, for his master thesis.
