@@ -1,8 +1,11 @@
-## Branch: master
+## master
 Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version. This includes functionality- and browser tests. 
 
-## Branch: develop
-This is the latest development version. It is (not fully!) tested, but contains cutting edge stuff. Would like to play around with new hot features, than use this version.
+## develop
+This branch contains the latest development version. It is (not fully!) tested, but contains cutting edge stuff. Would like to play around with new hot features, than use this version.
+
+## release-extension
+Contains required scripts to build archives to provide installation packages. 
 
 ## Outdated branches
 
