@@ -102,7 +102,7 @@ cache.enable       = false
 cache.query.enable = false
 ```
 
-you only have to set **store.virtuoso.username** and **store.virtuoso.password** with your previously login data for Virtuoso. If you want more performance, replace the last false's for the cache into **true**:
+you only have to set **store.virtuoso.username** and **store.virtuoso.password** with your previously login data for Virtuoso. If you want more performance, replace the last false's for the cache with **true**:
 
 ```
 cache.enable       = true
@@ -162,19 +162,18 @@ Now, you **have to** use the install routine for CubeViz to set it up:
 
 `make install`
 
-## 4. 
+## 4. Loading sample data to the Virtuoso
 
-# Loading sample data to the Virtuoso
-To load data in the virtuoso triple store we will use virtload.sh script.       
+You can use an existing knowledge base or use our sample dataset. To load data set in the virtuoso triple store we will use virtload.sh script. Please download:
+
 * [virtload.sh @ aksw-commons] (http://code.google.com/p/aksw-commons/source/browse/scripts/virtuoso/virtload.sh?r=6e797f18f2487a3f9d95a1d1d02d4b060a1d0de1)
 * [Sample dataset] (http://dl.dropbox.com/u/4882345/Projects/CubeViz/scoreboard.tar.gz) (**unzip** it after download!)
 
-To load dataset into your virtuoso triple store use previously loaded **virtuload.sh** and **scoreboard.tar.gz**:
-```
-sh virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba
-```
+To load dataset into your virtuoso triple store use previously loaded **virtuload.sh** and (unzipped) **scoreboard.tar.gz**:
 
-# Test
+`sh virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba`
+
+## 5. Test it
 Open your OntoWiki via http://localhost/ontowiki/ in the browser and choose the http://data.lod2.eu/scoreboard/ dataset in the left menu. A "Data Selection" module should appear on the left side. Select data and click on the button. You should see some charts on your screen. 
 
 # Enjoy! :)
