@@ -1,90 +1,168 @@
-Here we provide the full installation guide for CubeViz for the local development (for **Ubuntu 12.04**). It is **not suitable** for public access! 
+Here we provide the full installation guide for CubeViz on a local machine, running with **Ubuntu 12.04**. The introductions may fits to other distributions.
 
-# Getting started
+## 0. - Preparation
 
-You need a fully runable LAMP environment to run OntoWiki, Virtuoso and CubeViz together! If it is not the case for you, please read this first, before you continue: https://help.ubuntu.com/community/ApacheMySQLPHP       
+You need a fully runable LAMP environment to run OntoWiki, Virtuoso and CubeViz together! 
 
-Lets assume, that your web root is located under **/var/www/** (if not, please adapt following commands!)
+But before we start, here are some helpful links for you:
 
-# Installing OntoWiki
+* [Tutorial how to use the terminal](https://help.ubuntu.com/community/UsingTheTerminal) - We need the terminal later on, if you are not familiar with that, please read this link.
 
-Right switch to web root and install OntoWiki via:
+## 1.1 - Installation (OntoWiki and Virtuoso already installed)
+
+We assume that **OntoWiki** and **Virtuoso** are already installed. If not, please use one of the following Installation-parts (1.x)! 
+
+In this case you can go further to **2. - Setup OntoWiki's connection to Virtuoso**.
+
+## 1.2 - Installation (OntoWiki, but with MySQL-backend)
+
+We assume that **OntoWiki** runs with a **MySQL-backend**. First, you have to install Virtuoso. In Ubuntu 12.04 it should be enough to do
+
+`sudo apt-get install virtuoso-server`
+
+After the installation you will see a prompt where you have to put in your login data for database root user. Keep in mind, that we need these data later on!
+
+After that, you can check your installation to browsing to:
+
+`http://localhost:8890/`
+
+That should show you the Welcome page of Virtuoso Web Backend. Working? Great!
+
+If not, maybe the **service** was not started. You can do this by yourself:
+
+`sudo service virtuoso-opensource-6.1 start`
+
+If this did not work too, please read this [Wiki page from OntoWiki](https://github.com/AKSW/OntoWiki/wiki/VirtuosoBackend). Maybe you have to get the packages by your own and setup Virtuoso.
+
+After Virtuoso is ready to use, you can scroll down and go further with **2. Setup OntoWiki's connection to Virtuoso**
+
+## 1.3 - Installation (no OntoWiki, no Virtuoso installed)
+
+There is no OntoWiki and no Virtuoso on your local machine, right? We assume you are totally new to OntoWiki, so lets the installation the soft way :) 
+
+Grab the OntoWiki package from [Downloads section](https://github.com/AKSW/cubeviz.ontowiki/downloads), for instance [this](https://github.com/downloads/AKSW/cubeviz.ontowiki/ontowiki-cubeviz.tar.gz) and download.
+
+We assume that running [Apache2 webserver](http://wiki.ubuntuusers.de/Apache) and your web root is located under **/var/www**. If not, please adapt the following commands.
+
+First lets give your user write access to the files (create group www, add your user and set access level for www group). **Don't** do this, if you know how to add a new folder by yourself!
+
+```
+sudo groupadd www
+sudo adduser YOUR_USERNAME www
+sudo chgrp www /var/www
+sudo chmod g+w /var/www 
+```
+
+Now you have write access to /var/www. Switch to this directory:
 
 ```
 cd /var/www
-sudo mkdir ontowiki && sudo chmod 0777 ontowiki
-cd ontowiki && git clone https://github.com/AKSW/OntoWiki.git .
-```
-**Important:** Chmod ontowiki root folder to 0777 can be dangerous in some cases. So please use this commands only on your **local** machine, with no public access.
-
-If you have problems or questions, please read the following links:
-* https://github.com/AKSW/OntoWiki/wiki/GetOntowikiUsers
-* https://github.com/AKSW/OntoWiki/wiki/SetupDevelopers
-   
-Make sure, that you are on the master branch:       
-```
-git checkout master
 ```
 
-Then run the make install command:     
+Copy previously downloaded OntoWiki package to /var/www
+
 ```
-make install
+cp PATH_TO_OW_PACKAGE .
 ```
 
-Now the libraries (Erfurt and RDFauthor):      
+Unzip it 
+
 ```
-cd libraries
-rm -R Erfurt/ && rm -R RDFauthor/
-git clone https://github.com/AKSW/Erfurt.git && git clone https://github.com/AKSW/RDFauthor.git
+tar -zxvf PACKAGENAME 
 ```
 
-Now the configuration. Go back to OntoWiki root folder and create config.ini file via:
+_for instance ( tar -zxvf ontowiki-cubeviz.tar.gz )_. After that, switch to the OntoWiki folder.
+
+`cd ontowiki-cubeviz`
+
+Congratulations, your OntoWiki is ready to use :) 
+
+Now we need a running Virtuoso. Please go to **1.2 - Installation (OntoWiki, but with MySQL-backend)** and follow the introductions. Ignore the fact about MySQL-backend.
+
+## 2. - Setup OntoWiki's connection to Virtuoso
+
+Switch to your OntoWiki root folder
+
+`cd OW_ROOT`
+
+Open the config.ini with your favorite editor
+
+`nano config.ini`
+
+and adapt the following lines:
+
 ```
-cd .. && cp config.ini-dist config.ini
-nano config.ini
+store.backend           = virtuoso
+
+store.virtuoso.dsn         = VOS
+store.virtuoso.username    = "dba"
+store.virtuoso.password    = "dba"
+
+cache.enable       = false
+cache.query.enable = false
 ```
 
-**Notice:** If nano does not work, replace it with another editor.
+you only have to set **store.virtuoso.username** and **store.virtuoso.password** with your previously login data for Virtuoso. If you want more performance, replace the last false's for the cache into **true**:
 
-You **have to** use virtuoso configuration for OntoWiki. So pleae edit next lines in opened config.ini:
 ```
-1. store.backend           = virtuoso
-2. 
-3. store.virtuoso.dsn         = VOS
-4. store.virtuoso.username    = "dba"
-5. store.virtuoso.password    = "dba"
-6. 
-7. cache.enable       = true
-8. cache.query.enable = true
-9. debug = true
+cache.enable       = true
+cache.query.enable = true
 ```
-Line 1: Set database to the virtuoso. On lines 3-5 configure DSN as VOS and set username and password for accessing virtuoso. Lines 7-8 disable caching of the OntoWiki. Line 9: add this to the end of the file; it will give you error message if something will go wrong.        
 
-On how to setup and test Virtuoso and ODBC, please, read:     
-https://github.com/AKSW/OntoWiki/wiki/VirtuosoBackend       
-http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/IODBCPHPHOWTO
+That's it! Now you should be able to get access to Virtuoso via OntoWiki. Try it out and browse to your OntoWiki.
 
-After these steps OntoWiki should be able to load and work properly.
+## 3. - Install CubeViz
 
-# Installing CubeViz
-Go to extensions folder (ontowiki/extensions) and clone CubeViz there:
+Go to extensions folder (e.g. ontowiki-cubeviz/extensions):
+
+`cd extensions`
+
+At this point there are to ways to get CubeViz. The first one (**3.1 - CubeViz via archive**) is for normal user who want to **use** CubeViz and have no intention to hack the code. The other one is for developer who are familiar with Git and want to explore the code.
+
+### 3.1 - CubeViz via archive
+
+Download latest CubeViz package from [Downloads section](https://github.com/AKSW/cubeviz.ontowiki/downloads). For instance **cubeviz-0.5-Beta.tar.gz**. 
+
+Copy the package to your OntoWiki extension folder (_you are already there_):
+
+`cp PATH_TO_OW_PACKAGE .`
+
+Unzip it
+
+`tar -zxvf PACKAGENAME`
+
+Switch to cubeviz folder:
+
+`cd cubeviz`
+
+Now you have to set write permissions (0777) for folder **data/links**. You can do that by your own or with 
+
+`make install`
+
+Thats it. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to 
+
+### 3.2 - CubeViz via Git
+
+Clone repository into extensions folder:
+
 ```
-cd extensions
 git clone https://github.com/AKSW/cubeviz.ontowiki cubeviz
+cd cubeviz
 git checkout master
 ```
 
-Check that the extension is enabled, in **doap.n3** search the line:
+Check that the CubeViz is enabled, in **doap.n3** file search the line:
 ```
 owconfig:enabled "true"^^xsd:boolean ;
 ```
 
-If owconfig:enabled is **not** true, you have to set it.
+If owconfig:enabled is **not** true, you have to set it to true.
 
 Now, you **have to** use the install routine for CubeViz to set it up:
-```
-cd cubeviz && make install
-```
+
+`make install`
+
+## 4. 
 
 # Loading sample data to the Virtuoso
 To load data in the virtuoso triple store we will use virtload.sh script.       
