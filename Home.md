@@ -2,7 +2,7 @@ The following documentation in the wiki may assist you in installing, using and 
 
 ## Installation and Setup
 
-There different ways to install and setup CubeViz. Below a couple of links for different operating systems.
+There different ways to install and setup CubeViz. Below a couple of links only for Linux, by now.
 
 **Linux** 
   * [Ubuntu 12.04](Install-and-Setup-for-Ubuntu-12.04)
