@@ -5,7 +5,7 @@ Master branch contains the latest stable version of CubeViz. You should use **th
 This branch contains the latest development version. It is (not fully!) tested, but contains cutting edge stuff. Would like to play around with new hot features, than use this version.
 
 ## release-extension
-Contains required scripts to build archives to provide installation packages. 
+Contains required scripts to build archives to provide installation packages. For further information, please look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-branch-release-extension).
 
 ## Outdated branches
 
