@@ -1,0 +1,1 @@
+Here you can found further information about building a release package for CubeViz.
