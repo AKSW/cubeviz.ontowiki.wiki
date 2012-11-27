@@ -161,7 +161,7 @@ Now you have to set write permissions (0777) for folder **data/links**. You can 
 make install
 ```
 
-Thats it. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to 
+Thats it. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to section **4. Loading sample data to the Virtuoso** or **5. Test it**
 
 ### 3.2 - CubeViz via Git
 
