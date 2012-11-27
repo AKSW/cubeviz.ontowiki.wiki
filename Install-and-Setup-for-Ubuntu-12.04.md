@@ -18,19 +18,25 @@ In this case you can go further to **2. - Setup OntoWiki's connection to Virtuos
 
 We assume that **OntoWiki** runs with a **MySQL-backend**. First, you have to install Virtuoso. In Ubuntu 12.04 it should be enough to do
 
-`sudo apt-get install virtuoso-server`
+```
+sudo apt-get install virtuoso-server
+```
 
 After the installation you will see a prompt where you have to put in your login data for database root user. Keep in mind, that we need these data later on!
 
 After that, you can check your installation to browsing to:
 
-`http://localhost:8890/`
+```
+http://localhost:8890/
+```
 
 That should show you the Welcome page of Virtuoso Web Backend. Working? Great!
 
 If not, maybe the **service** was not started. You can do this by yourself:
 
-`sudo service virtuoso-opensource-6.1 start`
+```
+sudo service virtuoso-opensource-6.1 start
+```
 
 If this did not work too, please read this [Wiki page from OntoWiki](https://github.com/AKSW/OntoWiki/wiki/VirtuosoBackend). Maybe you have to get the packages by your own and setup Virtuoso.
 
@@ -73,7 +79,9 @@ tar -zxvf PACKAGENAME
 
 _for instance ( tar -zxvf ontowiki-cubeviz.tar.gz )_. After that, switch to the OntoWiki folder.
 
-`cd ontowiki-cubeviz`
+```
+cd ontowiki-cubeviz
+```
 
 Congratulations, your OntoWiki is ready to use :) 
 
@@ -83,11 +91,15 @@ Now we need a running Virtuoso. Please go to **1.2 - Installation (OntoWiki, but
 
 Switch to your OntoWiki root folder
 
-`cd OW_ROOT`
+```
+cd OW_ROOT
+```
 
 Open the config.ini with your favorite editor
 
-`nano config.ini`
+```
+nano config.ini
+```
 
 and adapt the following lines:
 
@@ -115,7 +127,9 @@ That's it! Now you should be able to get access to Virtuoso via OntoWiki. Try it
 
 Go to extensions folder (e.g. ontowiki-cubeviz/extensions):
 
-`cd extensions`
+```
+cd extensions
+```
 
 At this point there are to ways to get CubeViz. The first one (**3.1 - CubeViz via archive**) is for normal user who want to **use** CubeViz and have no intention to hack the code. The other one is for developer who are familiar with Git and want to explore the code.
 
@@ -125,19 +139,27 @@ Download latest CubeViz package from [Downloads section](https://github.com/AKSW
 
 Copy the package to your OntoWiki extension folder (_you are already there_):
 
-`cp PATH_TO_OW_PACKAGE .`
+```
+cp PATH_TO_OW_PACKAGE .
+```
 
 Unzip it
 
-`tar -zxvf PACKAGENAME`
+```
+tar -zxvf PACKAGENAME
+```
 
 Switch to cubeviz folder:
 
-`cd cubeviz`
+```
+cd cubeviz
+```
 
 Now you have to set write permissions (0777) for folder **data/links**. You can do that by your own or with 
 
-`make install`
+```
+make install
+```
 
 Thats it. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to 
 
@@ -160,7 +182,9 @@ If owconfig:enabled is **not** true, you have to set it to true.
 
 Now, you **have to** use the install routine for CubeViz to set it up:
 
-`make install`
+```
+make install
+```
 
 ## 4. Loading sample data to the Virtuoso
 
