@@ -5,6 +5,7 @@
 In our wiki you will found information about everything you have to know about CubeViz. For more information about the project, please have a look into the [**About**](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
 
 ### Getting started
+Here you can found information how to install and setup CubeViz and what your first steps could be. 
   * [Installation and setup](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
   * [Introductions-for-first-steps](https://github.com/AKSW/cubeviz.ontowiki/wiki/Introductions-for-first-steps)
 
