@@ -107,8 +107,8 @@ and adapt the following lines:
 store.backend           = virtuoso
 
 store.virtuoso.dsn         = VOS
-store.virtuoso.username    = "dba"
-store.virtuoso.password    = "dba"
+store.virtuoso.username    = "dba" ; <== Setting you have to set
+store.virtuoso.password    = "dba" ; <== Setting you have to set
 
 cache.enable       = false
 cache.query.enable = false
