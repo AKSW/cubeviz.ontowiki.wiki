@@ -12,7 +12,7 @@ CubeViz represent the statistical data set to be visualized as a faceted based b
 
 ## Who is involved?
 
-CubeViz is being developed by the following members of AKSW (Agile Knowledge Engineering and Semantic Web):
+CubeViz is being developed by the following members of [AKSW (Agile Knowledge Engineering and Semantic Web)](http://www.aksw.org):
 
 * [Michael Martin](http://aksw.org/MichaelMartin.html) (Principle Contact / Maintainer)
 * [Konrad Abicht](http://www.github.com/k00ni) (Development, User Interface)
