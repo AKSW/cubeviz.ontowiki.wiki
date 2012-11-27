@@ -1,1 +1,11 @@
-...
+## Server side 
+
+CubeViz component is part of the OntoWiki project, so it has the same requirements to run. Here you will find information about [deployment recommendation](https://github.com/AKSW/OntoWiki/wiki/Deployment-Recommendations) for OntoWiki. 
+
+### Here all a short list of requirements:
+
+ * Virtuoso Opensource Version **6.1.4** as database backend
+ * Webserver (for instance **Apache2, nginx or lighttp**)
+ * PHP **5.2+**
+
+A detailed description how to install and setup required software (for the moment only Ubuntu), please have a look in [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/Install-and-Setup-for-Ubuntu-12.04).
