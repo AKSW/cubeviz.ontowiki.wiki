@@ -1,7 +1,7 @@
 We supported the following modern browsers directly:
 
- * Firefox (Gecko engine)
- * Chromium (Webkit engine)
+ * [Firefox](http://www.mozilla.org/en-US/firefox/new/) (Gecko engine)
+ * [Chromium](http://www.chromium.org/) (Webkit engine)
 
 Directly means, that we test the backend and user interface with this browsers. Chromium based on [Webkit](http://www.webkit.org/), same goes for Safari, so if it runs in Chromium, it ought run in Safari too.
 
