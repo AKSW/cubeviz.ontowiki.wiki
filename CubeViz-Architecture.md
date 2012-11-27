@@ -1,2 +1,0 @@
-![Architecture of version1 as of 24th of May.](http://dl.dropbox.com/u/4882345/Architecture.svg)     
-Notice: all images are hosted on my DropBox folder, if something is missing - please contact me (Ivan Ermilov).
