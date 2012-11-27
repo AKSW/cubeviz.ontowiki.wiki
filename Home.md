@@ -12,7 +12,7 @@ Before you start using CubeViz please check both links to be sure that your syst
 
 If you sure that your system is able to run CubeViz have a look in the following links, which provide information how to install and setup CubeViz and what your first steps could be. 
   * [Installation and setup](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
-  * [Introductions-for-first-steps](https://github.com/AKSW/cubeviz.ontowiki/wiki/Introductions-for-first-steps)
+  * [First steps](https://github.com/AKSW/cubeviz.ontowiki/wiki/Introductions-for-first-steps)
 
 ### Internals
 * [Repository layout](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) contains information about the different branches and their purpose. 
