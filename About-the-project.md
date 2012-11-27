@@ -1,6 +1,21 @@
-Since the amount of available statistical data in the web is increasing in the past years, user-friendly accessibility to such data is becoming equally important There are also numerous statistical datasets published within the DataPortal by the European Commission. In dependence of the data format of these datasets (i.e. XLS, CSV), the containing data can be browsed by users with the help of different tools such as Google spreadsheet, Libre Office or MS Office. One of the upcoming data formats is the Resource Description Format (RDF) which is designed to represent data not on a document/text level but on a the level of information and facts. Furthermore RDF enables publishers to encode not only data items but also underlaying semantics. In order to represent such semantics, domain-specific vocabularies can be re-used or - if not available - can be generated. 
-The RDF DataCube vocabulary is one of the vocabularies used to encode statistics. There is an increasing amount of tools dealing with RDF in order to facilitate users to browse datasets encoded in this way. One of these tools is OntoWiki that ficilitates users to browse RDF data in a generic way. CubeViz was developed based on OntoWiki with the scope of offering user-friendly exploration possibilities for statistical data represented in RDF with the RDF DataCube vocabulary.
-HowTo, FAQ and Examples
+### Statistical data and the web
 
-CubeViz represent the statistical dataset to be visualized as a facetted based browsing component (located on the left side of the screen). This component enables the users to select interesting parts of the dataset. After selection the user can proceed while clicking on the button Show/Update Chart. One can instantly start using CubeViz while clicking on the button. As a result CubeViz processes a chart according to user's selection. The current version of CubeViz processes basic chart types - such as line, bar and pie chart facilitating the exploration up to two statistical dimensions in a data structure.
-If you need further information of how to use CubeViz have a look on our HowTo or FAQ page. Some impressions of possible outputs are listed on our page of examples, where you find explanations on some outputs of the statistical of the Digital Agenda Scoreboard of the European Commission.
+Since the amount of available statistical data in the web is increasing in the past years, user-friendly accessibility to such data is becoming equally important. There are also numerous statistical data sets published within the [Data Portal](https://ec.europa.eu/digital-agenda/en/scoreboard) by the European Commission. In dependence of the data format of these data sets (i.e. XLS, CSV), the containing data can be browsed by users with the help of different tools such as Google spreadsheet, Libre Office or MS Office. One of the upcoming data formats is the [Resource Description Format (RDF)](http://www.w3.org/RDF/) which is designed to represent data not on a document/text level but on a the level of information and facts. Furthermore RDF enables publishers to encode not only data items but also underlying semantics. In order to represent such semantics, domain-specific vocabularies can be re-used or - if not available - can be generated. 
+
+### Data Cube vocabulary encodes statistics 
+
+The [RDF DataCube vocabulary](http://www.w3.org/TR/vocab-data-cube/) is one of the vocabularies used to encode statistics. There is an increasing amount of tools dealing with RDF in order to facilitate users to browse data sets encoded in this way. One of these tools is [OntoWiki](http://aksw.org/Projects/OntoWiki.html) that facilitates users to browse RDF data in a generic way. CubeViz was developed based on OntoWiki with the scope of offering user-friendly exploration possibilities for statistical data represented in RDF with the RDF DataCube vocabulary.
+
+### What is CubeViz doing?
+
+CubeViz represent the statistical data set to be visualized as a faceted based browsing component. This component enables the users to select interesting parts of the data set. As a result CubeViz processes a chart according to user's selection. The current version of CubeViz processes basic chart types - such as line, bar and pie chart, facilitating the exploration up to two statistical dimensions in a data structure.
+
+## Who is involved?
+
+CubeViz is being developed by the following members of AKSW (Agile Knowledge Engineering and Semantic Web):
+
+* [Michael Martin](http://aksw.org/MichaelMartin.html) (Principle Contact / Maintainer)
+* [Konrad Abicht](http://www.github.com/k00ni) (Development, User Interface)
+* [Ivan Ermilov](http://aksw.org/IvanErmilov.html) (Development)
+
+Further information about it can be found [here](http://aksw.org/Projects/CubeViz.html). AKSW is hosted by the Chair of Business Information Systems (BIS) of the Institute of Computer Science (IfI) / University of Leipzig as well as the Institute for Applied Informatics (InfAI).
