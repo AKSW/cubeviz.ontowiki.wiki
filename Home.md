@@ -1,5 +1,9 @@
 # CubeViz - Visualizing Statistical Linked Data
 
+![Line of different charts](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/differentCharts.png)
+
+In our wiki you will found information about everything you have to know about CubeViz. For more information about the project, please have a look into [About-the-project](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
+
 ## Getting started
   * [Installation and setup](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
   * [Introductions-for-first-steps](https://github.com/AKSW/cubeviz.ontowiki/wiki/Introductions-for-first-steps)
