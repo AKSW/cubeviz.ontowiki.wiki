@@ -1,8 +1,9 @@
-We supported the following modern browsers directly:
+We support the following browsers:
 
- * [Firefox](http://www.mozilla.org/en-US/firefox/new/) (Gecko engine)
- * [Chromium](http://www.chromium.org/) (Webkit engine)
+ * [Firefox](http://www.mozilla.org/en-US/firefox/new/)
+ * [Chrome] (www.google.com/chrome)
+ * [Chromium](http://www.chromium.org/)
 
-Directly means, that we test the backend and user interface with this browsers. Chromium based on [Webkit](http://www.webkit.org/), same goes for Safari, so if it runs in Chromium, it ought run in Safari too.
+As part of our release plan we test CubeViz as well with other browsers such as Internet Explorer 7, 8 and 9.
 
-Before major releases we test everything with Internet Explorer 7 and 8. The performance is not ideal in both, but the user interface looks the same and functionality should be working as it should.
+More detailed information about the versions of tested browser will presented here soon.
