@@ -1,20 +1,20 @@
-# CubeViz - Visualizing Statistical Linked Data
+# CubeViz - The RDF DATACUBE Browser
+CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube vocabulary which is the current state-of-the-art regarding the representation of statistical data in RDF. This vocabulary is compatible with SDMX and increasingly being adopted. Based on the Data Cube vocabulary, CubeViz is generating a facetted browsing widget that provides possibilities to interactivly filter observations which are to be visualized in charts. More detailed information about CubeViz can be found in the [**About**](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
 
 ![Line of different charts](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/differentCharts.png)
 
-In our wiki you will found information about everything you have to know about CubeViz. For more information about the project, please have a look into the [**About**](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
+## Our wikipages are structured as follows
 
-### Getting started
+### Information about using CubeViz
+* [**How to use CubeViz**](https://github.com/AKSW/cubeviz.ontowiki/wiki/HowTo)
+* [**Supported browsers**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Supported-browsers)
+* [**Frequently asked questions (FAQ)](https://github.com/AKSW/cubeviz.ontowiki/wiki/FAQ)
 
-Before you start using CubeViz please check both links to be sure that your system fits the requirements.
-  * [Supported browsers](https://github.com/AKSW/cubeviz.ontowiki/wiki/Supported-browsers)
-  * [Requirements](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements)
+### Information about setting up CubeViz
+* [**Requirements**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) 
+* [**Installation and Configuration**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
 
-If you sure that your system is able to run CubeViz have a look in the following links, which provide information how to install and setup CubeViz and what your first steps could be. 
-  * [Installation and setup](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
-  * [First steps](https://github.com/AKSW/cubeviz.ontowiki/wiki/Introductions-for-first-steps)
-
-### Internals
+### Information for developers of CubeViz
 * [Repository layout](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) contains information about the different branches and their purpose. 
 
 ## Demo
