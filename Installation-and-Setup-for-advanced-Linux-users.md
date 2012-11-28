@@ -1,4 +1,4 @@
-These instructions are for **advanced** Linux users whose are familiar with terminal, Git and such tools. 
+These instructions are for **advanced** Linux users, that are familiar with command line, git and make. 
 
 ## OntoWiki
 
