@@ -1,19 +1,11 @@
 On this page a collection of branches in the repository. Each branch has its own purpose, so please keep the following information in mind, if you work with them.
 
 ## master
-Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version. This includes functionality- and browser tests too. For information about supported browsers, have a look [Supported-browsers](https://github.com/AKSW/cubeviz.ontowiki/wiki/here). In general, we merge a stable develop-branch state into master branch. 
+Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version. This includes functionality- and browser tests too. For information about supported browsers, have a look [Supported-browsers](https://github.com/AKSW/cubeviz.ontowiki/wiki/here). In general, we merge a stable release branch state into master branch. 
 
 Git command to switch to this branch:
 ```
 git checkout master
-```
-
-## release-extension
-Contains required scripts to build archives to provide installation packages. For further information, please look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-branch-release-extension).
-
-Git command to switch to this branch:
-```
-git checkout release-extension
 ```
 
 ## Release branches (e.g. v0.6)
