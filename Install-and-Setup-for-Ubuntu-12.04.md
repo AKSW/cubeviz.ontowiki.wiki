@@ -135,9 +135,7 @@ At this point there are to ways to get CubeViz. The first one (**3.1 - CubeViz v
 
 ### 3.1 - CubeViz via archive
 
-Download latest CubeViz package from [Downloads section](https://github.com/AKSW/cubeviz.ontowiki/downloads). For instance **cubeviz-0.5-Beta.tar.gz**. 
-
-Copy the package to your OntoWiki extension folder (_you are already there_):
+Download CubeViz 0.6 [here](https://github.com/AKSW/cubeviz.ontowiki/raw/v0.6/deployment/generated-packages/cubeviz.tar.gz). Copy it to your OntoWiki extension folder (_you are already there_):
 
 ```
 cp PATH_TO_OW_PACKAGE .
