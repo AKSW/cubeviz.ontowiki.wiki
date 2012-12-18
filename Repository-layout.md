@@ -8,14 +8,6 @@ Git command to switch to this branch:
 git checkout master
 ```
 
-## develop
-This branch contains the latest development version. It is (not fully!) tested, but contains cutting edge features, maybe you want to test. Would you like to play around with new hot features, than use this version. The develop branch is the origin for the master and release-extension branch, that means, that we develop and organize all files in here, and after it is well tested, we merge develop into master respectively release-branch. 
-
-Git command to switch to this branch:
-```
-git checkout develop
-```
-
 ## release-extension
 Contains required scripts to build archives to provide installation packages. For further information, please look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-branch-release-extension).
 
@@ -23,6 +15,13 @@ Git command to switch to this branch:
 ```
 git checkout release-extension
 ```
+
+## Release branches (e.g. v0.6)
+This branches contain release related commits and it could be possible that they are outdated! Idea is that each branch is separate and each new release branch will based on the latest existing one *(0.5 > 0.6 > 0.7)*. We try to keep the latest two release branches up to date, but in general we only develop in the latest one.
+
+### Latest release branch
+
+It contains cutting edge features. Wanna play around with new hot features, than use this branch. But keep in mind that the code is not well tested!
 
 ## Outdated branches
 
