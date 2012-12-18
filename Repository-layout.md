@@ -8,7 +8,7 @@ Git command to switch to this branch:
 git checkout master
 ```
 
-## Release branches (e.g. v0.6)
+## Release branches (e.g. v0.5, v0.6)
 This branches contain release related commits and it could be possible that they are outdated! Idea is that each branch is separate and each new release branch will based on the latest existing one *(0.5 > 0.6 > 0.7)*. We try to keep the latest two release branches up to date, but in general we only develop in the latest one.
 
 ### Latest release branch
