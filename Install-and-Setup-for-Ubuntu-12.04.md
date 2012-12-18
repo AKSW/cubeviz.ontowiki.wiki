@@ -186,14 +186,23 @@ make install
 
 ## 4. Loading sample data to the Virtuoso
 
-You can use an existing knowledge base or use our sample dataset. To load data set in the virtuoso triple store we will use virtload.sh script. Please download:
+You can use an existing knowledge base (which must contain Data Cube information) or use our sample dataset. Wanna use our dataset? Simply download it [here](https://github.com/AKSW/cubeviz.ontowiki/raw/v0.6/assets/exampleCube.ttl). After that open the installed OntoWiki in the browser. Login as Admin or dba (Virtuoso admin).
 
-* [virtload.sh @ aksw-commons] (http://code.google.com/p/aksw-commons/source/browse/scripts/virtuoso/virtload.sh?r=6e797f18f2487a3f9d95a1d1d02d4b060a1d0de1)
-* [Sample dataset] (http://dl.dropbox.com/u/4882345/Projects/CubeViz/scoreboard.tar.gz) (**unzip** it after download!)
+After you logged in, you will see in the left sidebar a box named **Knowledge Bases**. Click to **Edit** > **Create Knowledge Base**. The side will reload and you will see a form.
 
-To load dataset into your virtuoso triple store use previously loaded **virtuload.sh** and (unzipped) **scoreboard.tar.gz**. (adapt the last 2 parameters **dba** and **dba**, if your login data for Virtuoso differs):
+Insert
+```
+http://example.cubeviz.org/datacube/
+```
+into the text field **Knowledge Base URI**. 
 
-`sh virtload.sh scoreboard1DSD.nt http://data.lod2.eu/scoreboard/ 1111 dba dba`
+Select the radio button **Upload a file** and select the previously downloaded example [dataset](https://github.com/AKSW/cubeviz.ontowiki/raw/v0.6/assets/exampleCube.ttl). 
+
+After you selected it, click to **Create Knowledge Base** in the right toolbar at the top.
+
+After the side reloads the box "Knowledge Bases" will contain a further member: **Example DataCube Knowledge Base**. That is the example dataset. Click it!
+
+Now you will see a new box in the left sidebar named **Data Selection** that is from CubeViz :) Click to **Show Visualization** button.
 
 ## 5. Test it
 Open your OntoWiki via http://localhost/ontowiki/ in the browser and choose the http://data.lod2.eu/scoreboard/ dataset in the left menu. A "Data Selection" module should appear on the left side. Select data and click on the button. You should see some charts on your screen. 
