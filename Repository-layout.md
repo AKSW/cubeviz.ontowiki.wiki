@@ -3,11 +3,6 @@ On this page a collection of branches in the repository. Each branch has its own
 ## master branch
 Master branch contains the latest stable version of CubeViz. You should use **this**, if you need a stable and well tested version. This includes functionality- and browser tests too. For information about supported browsers, have a look [Supported-browsers](https://github.com/AKSW/cubeviz.ontowiki/wiki/here). In general, we merge a stable release branch state into master branch. 
 
-Git command to switch to this branch:
-```
-git checkout master
-```
-
 ## Release branches (e.g. v0.5, v0.6)
 This branches contain release related commits and it could be possible that they are outdated! Idea is that each branch is separate and each new release branch will based on the latest existing one *(0.5 > 0.6 > 0.7)*. We try to keep the latest two release branches up to date, but in general we only develop in the latest one.
 
