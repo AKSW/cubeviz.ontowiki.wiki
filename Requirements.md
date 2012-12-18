@@ -5,8 +5,8 @@ CubeViz component is part of the OntoWiki project, so it has the same requiremen
 ### Here all requirements at a glance:
 
  * OntoWiki
-   * **OntoWiki 0.9.7+** for **CubeViz v0.6+**
-   * **OntoWiki 0.9.6** for **CubeViz v0.5**
+   * **OntoWiki 0.9.7+** for [**CubeViz v0.6+**](https://github.com/AKSW/cubeviz.ontowiki/tree/v0.6)
+   * [**OntoWiki 0.9.6**](https://github.com/AKSW/OntoWiki/tree/16edcca87737dc4af93d593326e527cf896bedf1) for [**CubeViz v0.5**](https://github.com/AKSW/cubeviz.ontowiki/tree/v0.5)
  * Virtuoso Opensource Version **6.1.4** as database backend
  * Webserver (for instance **Apache2, nginx or lighttp**)
  * PHP **5.2+**
