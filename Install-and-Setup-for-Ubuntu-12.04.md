@@ -202,9 +202,6 @@ After you selected it, click to **Create Knowledge Base** in the right toolbar a
 
 After the side reloads the box "Knowledge Bases" will contain a further member: **Example DataCube Knowledge Base**. That is the example dataset. Click it!
 
-Now you will see a new box in the left sidebar named **Data Selection** that is from CubeViz :) Click to **Show Visualization** button.
+Now you will see a new box in the left sidebar named **Data Selection** that is from CubeViz :) Click to **Show Visualization** button and ...
 
-## 5. Test it
-Open your OntoWiki via http://localhost/ontowiki/ in the browser and choose the http://data.lod2.eu/scoreboard/ dataset in the left menu. A "Data Selection" module should appear on the left side. Select data and click on the button. You should see some charts on your screen. 
-
-# Enjoy! :)
+# .. enjoy! :)
