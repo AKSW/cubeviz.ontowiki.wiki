@@ -46,7 +46,7 @@ After Virtuoso is ready to use, you can scroll down and go further with **2. Set
 
 There is no OntoWiki and no Virtuoso on your local machine, right? We assume you are totally new to OntoWiki, so lets the installation the soft way :) 
 
-Grab the [OntoWiki package for CubeViz 0.6](https://github.com/AKSW/cubeviz.ontowiki/blob/v0.6/deployment/generated-packages/ontowiki-cubeviz.tar.gz) and download.
+Grab the [OntoWiki package for CubeViz 0.6](https://github.com/AKSW/cubeviz.ontowiki/raw/v0.6/deployment/generated-packages/ontowiki-cubeviz.tar.gz) and download.
 
 We assume that running [Apache2 webserver](http://wiki.ubuntuusers.de/Apache) and your web root is located under **/var/www**. If not, please adapt the following commands.
 
