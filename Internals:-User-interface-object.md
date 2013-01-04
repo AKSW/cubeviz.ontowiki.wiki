@@ -6,11 +6,11 @@ The following code illustrates the object structure:
 // this.app._.ui
 {
     visualization: {
-        className: ""
+        class: ""
     }
 
     visualizationSettings: {
-        relatedToClassName: "",
+        relatedToClass: "",
         // the rest of the properties depending on the visualization settings
     }
 }
