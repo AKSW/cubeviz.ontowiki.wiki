@@ -11,7 +11,8 @@ The following code illustrate
     }
 
     visualizationSettings: {
-        
+        relatedToClassName: "",
+        // the rest of the properties depending on the visualization settings
     }
 }
 ```
