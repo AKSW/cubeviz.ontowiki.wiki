@@ -10,11 +10,16 @@ The following code illustrate
         className: ""
     }
 
-    settings: {
-
+    visualizationSettings: {
+        
     }
 }
 ```
 
 ### ui.visualization
 
+This sub object stores data about the current selected visualization / chart. 
+
+### ui.visualizationSettings
+
+This sub object stores data about the settings of the current selected visualization / chart. After you select another visualization, CubeViz will try to use most of existing settings for the new visualization. Settings that could not be used, will be deleted or reset. 
