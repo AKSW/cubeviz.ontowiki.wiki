@@ -6,7 +6,6 @@ The following code illustrates the object structure:
 // this.app._.ui
 {
     visualization: {
-        label: "",
         className: ""
     }
 
