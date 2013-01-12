@@ -1,4 +1,4 @@
-From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. 
+From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. Please read page [**Upgrade an existing installation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) if you plan to upgrade your version.
 
 ## v0.6
 
