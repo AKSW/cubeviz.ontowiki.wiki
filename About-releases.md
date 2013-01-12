@@ -1,0 +1,9 @@
+From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. 
+
+## v0.6
+
+## v0.5
+
+Major topic was to rewrite the code to make it easier to adapt for further improvements. For that, we used [TypeScript](http://www.typescriptlang.org/) to write our JavaScript code. It is a new technology and langauge that contains JavaScript as a subset and provides a couple of really usefully features, for instance a clean class handling: hierarchies, extends, interfaces, no Object shoving anymore! We used that to create a couple of classes to handle our communication with the server. [DataSet.ts](https://github.com/AKSW/cubeviz.ontowiki/blob/v0.5/static/typescript/src/classes/DataSet.ts) is one of these and loads datasets for a given data structure definition. 
+
+Furthermore we added a chart selector to the user interface. With that you are able to switch between different visualizations for the same bunch of data.
