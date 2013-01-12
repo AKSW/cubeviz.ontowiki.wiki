@@ -4,7 +4,7 @@ Major points for incompatibilities:
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
 
-## v0.5 to v0.6
+## v0.5 -> v0.6
 
 ### ChartConfig.js (Please have a look into ChartConfig.js.dist for a working version)
 * **Removed** 
