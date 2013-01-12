@@ -1,4 +1,13 @@
 CubeViz is under heavy development, so it could be possible, for instance, that we have to break the API-compatibility between release or change something in the configuration (ChartConfig.js) This page contains information about incompatible changes between releases. Please read that **before** you upgrade your CubeViz installation, or make yourself a Caffè Latte and enjoy the night finding the bug :)
 
+Major points for incompatibilities: 
+* **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
+* **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
+
 ## v0.5 to v0.6
 
+### ChartConfig.js
+* **Removed** 
+  * *nothing*
+* **Moved**
+  * Entry of **defaultValue** moved the values entry. Add **isDefault** property to this element, which is the default one.
