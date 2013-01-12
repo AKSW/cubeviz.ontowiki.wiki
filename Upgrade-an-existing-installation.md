@@ -23,13 +23,13 @@ Major points for incompatibilities:
 
 // before: simple array with exactly one item inside //
                          "defaultValue": [ { "label": "Bar", "value": "bar" } ],
-// before //
+///////////////////////////////////////////////////////
 
                          "values": [
 
 // after: remove defaultValue, add item to values, add isDefault //
                              { "label": "Bar", "value": "bar", "isDefault": true },
-// after //
+///////////////////////////////////////////////////////////////////
 
                              { "label": "Column", "value": "column" }
                          ],
