@@ -6,8 +6,34 @@ Major points for incompatibilities:
 
 ## v0.5 to v0.6
 
-### ChartConfig.js
+### ChartConfig.js (Please have a look into ChartConfig.js.dist for a working version)
 * **Removed** 
   * *nothing*
 * **Moved**
-  * Entry of **defaultValue** moved the values entry. Add **isDefault** property to this element, which is the default one.
+  * Entry of **defaultValue** moved the values entry. Add **isDefault** property to this element, which is the default one. In the following a code snippet to show you the change:
+```
+"0": {
+        "charts": [
+            {
+                "label": "bar",
+                ...
+                "options": [
+                     {
+                         "label": "Type",
+
+// before: simple array with exactly one item inside //
+                         "defaultValue": [ { "label": "Bar", "value": "bar" } ],
+// before //
+
+                         "values": [
+
+// after: remove defaultValue, add item to values, add isDefault //
+                             { "label": "Bar", "value": "bar", "isDefault": true },
+// after //
+
+                             { "label": "Column", "value": "column" }
+                         ],
+                         "key": "chart.type",
+                         "type": "array"
+                     },
+```
