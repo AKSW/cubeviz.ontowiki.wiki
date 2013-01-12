@@ -37,3 +37,6 @@ Major points for incompatibilities:
                          "type": "array"
                      },
 ```
+* **Renamed**
+  * Content of each **defaultConfig > chart > renderTo** entry was renamed from **container** to **cubeviz-index-visualization**
+  * Each class got a new prefix: **CubeViz_**. For instance: Visualization_HighCharts_Bar > CubeViz_Visualization_HighCharts_Bar
