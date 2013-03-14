@@ -40,3 +40,4 @@ Major points for incompatibilities:
 * **Renamed**
   * Content of each **defaultConfig > chart > renderTo** entry was renamed from **container** to **cubeviz-index-visualization**
   * Each class got a new prefix: **CubeViz_**. For instance: Visualization_HighCharts_Bar > CubeViz_Visualization_HighCharts_Bar
+  * Key of an chart object was renamed from **class** to **className** (avoids problems in IE)
