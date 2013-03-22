@@ -1,8 +1,8 @@
 # CubeViz - The RDF DATACUBE Browser
 CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube vocabulary which is the current state-of-the-art regarding the representation of statistical data in RDF. This vocabulary is compatible with SDMX and increasingly being adopted. Based on the Data Cube vocabulary, CubeViz is generating a facetted browsing widget that provides possibilities to interactivly filter observations which are to be visualized in charts. More detailed information about CubeViz can be found in the [**About**](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
 
-![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.5_IndexActionScreenshot.png)
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.6_visualization.png)
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.5_IndexActionScreenshot.png)
 
 ## Our wikipages are structured as follows
 
