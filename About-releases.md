@@ -8,6 +8,10 @@ Furthermore it's now possible to remember both the selected cube configuration a
 
 And there is now a more or less complete test suite on server- and client side.
 
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.6_visualization.png)
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.6_legendObservations.png)
+
 ## v0.5
 
 Major topic was to rewrite the code to make it easier to adapt for further improvements. For that, we used [TypeScript](http://www.typescriptlang.org/) to write our JavaScript code. It is a new technology and language developed by Microsoft which contains JavaScript as a subset and provides a couple of really usefully features, for instance a clean class handling: hierarchies, extends, interfaces, no Object shoving anymore! We used that to create a couple of classes to handle our communication with the server. [DataSet.ts](https://github.com/AKSW/cubeviz.ontowiki/blob/v0.5/static/typescript/src/classes/DataSet.ts) is one of these and loads datasets for a given data structure definition. 
