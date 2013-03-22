@@ -45,3 +45,4 @@ Major points for incompatibilities:
   * Content of each **defaultConfig > chart > renderTo** entry was renamed from **container** to **cubeviz-index-visualization**
   * Each class got a new prefix: **CubeViz_**. For instance: Visualization_HighCharts_Bar > CubeViz_Visualization_HighCharts_Bar
   * Key of an chart object was renamed from **class** to **className** (avoids problems in IE)
+  * **doap.n3** renamed to **doap.n3-dist** (now it is possible to maintain your own configuration without getting disturbed by the versioning system). You have to create a copy of **doap.n3-dist** and it must have the filename **doap.n3** to get recognized by OntoWiki.
