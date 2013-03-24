@@ -159,7 +159,7 @@ The last thing to do is to execute the following command:
 make install
 ```
 
-It will copy the **doap.n3-dist** to **doap.n3**. You can do this by your own. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to section **4. Loading sample data to the Virtuoso** or **5. Test it**
+It will copy the **doap.n3-dist** to **doap.n3**. But you can do this by your own as well. Reload your OntoWiki page and you should see the CubeViz sidebar on the left! Now you can go further to section **4. Loading sample data to the Virtuoso** or **5. Test it**
 
 ### 3.2 - CubeViz via Git
 
