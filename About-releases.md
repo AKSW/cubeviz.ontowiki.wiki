@@ -1,5 +1,9 @@
 From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. Please read page [**Upgrade an existing installation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) if you plan to upgrade your version.
 
+## v0.7
+
+First, we concentrated us on a fully translation. From now on CubeViz is fully translated and can be easily extend to further languages.
+
 ## v0.6
 
 All user interface parts were visually reworked to improve the user experience. For that, we added a couple of icons, click to see help texts or meta data about the related resource. Another change was restructuring the user interface and add new items, for instance sort buttons (sort by alphabet or check status) in component dialog. Additionally we added a legend at the bottom of the visualization to let the user see, what the selected configuration is. There are information about the component elements itself, but also for the retrieved observations.
