@@ -7,7 +7,7 @@ Major points for incompatibilities:
 ## 0.6 > 0.7
 
 * **Renamed**
-  * **CubevizModule.php** renamed to **Dataselection.php**; related files such as CSS or templates adapted
+  * **CubevizModule.php** renamed to **DataselectionModule.php**; related files such as CSS or templates adapted
 
 ## v0.5 > v0.6
 
