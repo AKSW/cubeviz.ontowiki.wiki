@@ -8,8 +8,6 @@ Major points for incompatibilities:
 
 * **Renamed**
   * **CubevizModule.php** renamed to **DataselectionModule.php**; related files such as CSS or templates adapted
-
-
 * **Moved**
   * **cubeVizApp._.data.selectedComponents.measures** removed, there is only **cubeVizApp._.data.selectedMeasure** from now on, which represents the selected measure.
 
