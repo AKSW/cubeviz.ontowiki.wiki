@@ -19,6 +19,7 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 
 ## Hack CubeViz
 * [**Setup hack environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-hack-environment) - Because a real hack3r needs good tools
+* [**About the user interface architecture**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture)
 * [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) - Description about all branches in use and their purpose.
 
 ## Demo
