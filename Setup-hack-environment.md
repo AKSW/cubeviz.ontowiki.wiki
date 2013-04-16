@@ -1,4 +1,4 @@
-The following introductions are focused on Linux users. If you use a different OS please adapt the commands. Well, lets start setup the environment. In a nutshell, you just need an editor and maybe access to the database, in the case you want to modify the data itself. Because CubeViz is an extension of OntoWiki, the whole backend is written in PHP, using [Zend Framework](http://framework.zend.com/) (1.x).
+The following introductions are focused on Linux users. If you use a different OS please adapt the commands. Well, lets start setup the environment. 
 
 ## Using Virtuoso backend
 
@@ -10,8 +10,71 @@ Sometimes its necessary to install the conductor by yourself:
 sudo apt-get install virtuoso-vad-conductor
 ```
 
-## TypeScript
+## TypeScript and the user interface
+
+CubeViz's frontend is written in [TypeScript](http://www.typescriptlang.org/Tutorial/), but compiled to one JavaScript file later on. One reason was the improved usability of the code itself, enabling real object oriented programming etc. pp. Do not worry, JavaScript is a subset of TypeScript and every JavaScript program is a valid TypeScript program too.
+
+There is a folder called [**typescript**](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript). Here are all the TypeScript related content. in the following a description of its content:
+
+ * **Makefile** - Small make file containing helpful commands to setup and compile TypeScript files
+ * **declaration** - Contains [declaration](http://en.wikipedia.org/wiki/TypeScript#Declaration_files) files for libraries CubeViz uses.
+ * **src** - The heart of the user interface. Here is program logic as well as user interface related code located. 
+ * **tsc** - Files used as parameter for the TypeScript compiler to say him what TypeScript files he has to compile in one JavaScript file.
+
+### Install TypeScript
+
+Use your terminal and switch to your CubeViz folder and than to the **typescript** one. After that execute the following command in it:
+
+```
+make install-typescript
+```
+
+It will install [node.js](http://nodejs.org/about/) and the TypeScript compiler. Node.js is necessary because the TypeScript compiler is one of its modules.
+
+### Compile changed TypeScript files
+
+You changed some file in the src folder and want to see how it looks, than execute the following command in the typescript folder:
+
+```
+make build-javascript
+```
+
+That will compiles all files which are located in the src folder. Sorry, but you always have to execute this command after you changed something.
+
+### Add further TypeScript files
+
+Usually its not required to add further TypeScript files. But you can add your own files to one of the files located in the **tsc** folder. There are two files:
+
+* **Main.txt** - It contains references to all files necessary for the user interface to work properly. Referenced files are only from:
+  * typescript/src/ **Model**
+  * typescript/src/ **View**
+* **Test.txt** - For test purpose only. It contains a couple of test cases for the user interface to execute directly in the browser using console.
 
 ## Set context in doap.n3
 
-## 
+Your local [**doap.n3**](https://github.com/AKSW/cubeviz.ontowiki/blob/master/doap.n3-dist) contains the configuration for your CubeViz installation. As default, it contains the following line:
+
+```
+:context "production"^^xsd:string ;
+```
+
+The syntax of the file is [**Notation3**](http://en.wikipedia.org/wiki/Notation3). This line says that CubeViz runs in the **production** context. Which means, that there is **NO** console output and a couple of other things. In a nutshell: you hide as much as possible of the problems or warnings that may occur while using CubeViz.
+
+But as a developer you want to know such things. So, change the line to this one:
+
+```
+:context "development"^^xsd:string ;
+```
+
+After reloading the page in your browser, you should see console output. It may looks something like this (in Chrome):
+
+```
+cubeVizApp._:
+Object {data: Object, ui: Object, backend: Object}
+```
+
+Its the application object for CubeViz and contains everything to make it run. For more information about this have a look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture). 
+
+## PHP, Zend Framework and the backend
+
+Because CubeViz is an extension of OntoWiki, the whole backend is written in PHP, using [Zend Framework](http://framework.zend.com/) (1.x).
