@@ -6,19 +6,20 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 
 ## Our wikipages are structured as follows
 
-### Information about using CubeViz
+### Using CubeViz
 * [**How to use CubeViz**](https://github.com/AKSW/cubeviz.ontowiki/wiki/HowTo)
 * [**Supported browsers**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Supported-browsers)
 * [**Frequently asked questions (FAQ)**](https://github.com/AKSW/cubeviz.ontowiki/wiki/FAQ)
 
-### Information about setting up CubeViz
+### Install, setup and upgrade
 * [**Requirements**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) - This component requires some particular software. Please read this section if you want to setup CubeViz or thinking about to upgrade it
 * [**Installation and configuration**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
 * [**Upgrade an existing installation**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) - Please read it, when you make a jump to a new release, such as v0.5 to v0.6!
 * [**About releases**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/About-releases) - It contains information about your major releases, whats new, new features, ... may have a look?
 
-### Information for developers of CubeViz
-* [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) contains information about the different branches and their purpose. 
+## Hack CubeViz
+* [**Setup hack environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-hack-environment) - Because a real hack3r needs good tools
+* [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) - Description about all branches in use and their purpose.
 
 ## Demo
 A demo can be found [here](http://cubeviz.aksw.org/). 
