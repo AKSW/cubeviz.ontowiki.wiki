@@ -8,7 +8,7 @@ First, we concentrated us on a fully translation. From now on CubeViz is fully t
 
 On the image you have both left the old one and right the new one. Our intention was to improve the overview about the selection itself as well as show as much information about the different kinds of the configuration, for instance label and description for each entry. Furthermore we use the dialog you already know from the component element selection for the dataset, attribute and measurement selection as well. You read it right, its additional possible to select between different attributes and measures.
 
-These small icons you see in the new sidebar are from the [Semicon project](https://github.com/k00ni/semicon)!
+These small icons you see in the new sidebar are from the [Semicon project](https://github.com/k00ni/semicon#semicon)!
 
 ## v0.6
 
