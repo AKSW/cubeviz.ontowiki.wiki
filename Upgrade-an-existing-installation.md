@@ -1,8 +1,13 @@
-CubeViz is under heavy development, so it could be possible, for instance, that we have to break the API-compatibility between releases or change something in the configuration (ChartConfig.js) This page contains information about incompatible changes between releases. Please read that **before** you upgrade your CubeViz installation, or make yourself a Caffè Latte and enjoy the night finding the bug :)
+CubeViz is under heavy development, so it could be possible, for instance, that we have to break the API-compatibility between releases or change something in the configuration (**ChartConfig.js**) This page contains information about incompatible changes between releases. Please read that **before** you upgrade your CubeViz installation, or make yourself a Caffè Latte and enjoy the night finding the bug :)
 
 Major points for incompatibilities: 
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
+
+## 0.7 > 0.8
+
+* **Changed**
+  * **doap.n3-dist** - It contains queries and layout information for **analyze action**. So simply override your doap.n3 with new doap.n3-dist, except you made some changes than save these and copy them into the new doap.n3.
 
 ## 0.6 > 0.7
 
