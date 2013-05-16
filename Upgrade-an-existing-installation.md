@@ -4,19 +4,19 @@ Major points for incompatibilities:
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
 
-## 0.7 > 0.8
+## Upgrade from _0.7_ to _0.8_
 
 * **Changed**
   * **doap.n3-dist** - It contains queries and layout information for **analyze action**. So simply override your doap.n3 with new doap.n3-dist, except you made some changes than save these and copy them into the new doap.n3.
 
-## 0.6 > 0.7
+## Upgrade from _0.6_ to _0.7_
 
 * **Renamed**
   * **CubevizModule.php** renamed to **DataselectionModule.php**; related files such as CSS or templates adapted
 * **Moved**
   * **cubeVizApp._.data.selectedComponents.measures** removed, there is only **cubeVizApp._.data.selectedMeasure** from now on, which represents the selected measure.
 
-## 0.5 > 0.6
+## Upgrade from _0.5_ to _0.6_
 
 ### ChartConfig.js (Please have a look into ChartConfig.js.dist for a working version)
 * **Removed** 
