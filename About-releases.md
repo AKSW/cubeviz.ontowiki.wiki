@@ -4,9 +4,11 @@ From time to time we release a new version of CubeViz. In each version we focuse
 
 In this release we concentrated us on a few particular features:
 
-* Support for **materialized Slice and Dice**
+* Support for **materialized [slice and dice](http://www.w3.org/TR/vocab-data-cube/#cubes-slices)**
 * Add an **analyze tool** to get an overview about general information of a selected DataCube plus integration of integrity constraints (addresses criteria what a well-formed data cube is: http://www.w3.org/TR/vocab-data-cube/#wf-rules)
 * **Export** in various formats, for the moment RDF/Turtle and CSV are supported!
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.8_newFeatures.png)
 
 [Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) is a list of all solved issues in this milestone.
 
