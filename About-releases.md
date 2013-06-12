@@ -8,6 +8,8 @@ In this release we concentrated us on a few particular features:
 * Add an **analyze tool** to get an overview about general information of a selected DataCube plus integration of integrity constraints (addresses criteria what a well-formed data cube is: http://www.w3.org/TR/vocab-data-cube/#wf-rules)
 * **Export** in various formats, for the moment RDF/Turtle and CSV are supported!
 
+Here a screenshot containing UI-parts of all these features:
+
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.8_newFeatures.png)
 
 [Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) is a list of all solved issues in this milestone.
