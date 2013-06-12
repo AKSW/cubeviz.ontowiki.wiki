@@ -1,5 +1,16 @@
 From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. Please read page [**Upgrade an existing installation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) if you plan to upgrade your version.
 
+## v0.8
+
+In this release we concentrated us on a few particular features:
+
+* Support for **materialized Slice and Dice**
+* Add an **analyze tool** to get an overview about general information of a selected DataCube plus integration of integrity constraints (addresses criteria what a well-formed data cube is: http://www.w3.org/TR/vocab-data-cube/#wf-rules)
+* **Export** in various formats, for the moment RDF/Turtle and CSV are supported!
+
+[Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) is a list of all solved issues in this milestone.
+
+
 ## v0.7
 
 First, we concentrated us on a fully translation. From now on CubeViz is fully translated and can be easily extend to further languages. After that we heavily face lift the left sidebar.
@@ -9,6 +20,8 @@ First, we concentrated us on a fully translation. From now on CubeViz is fully t
 On the image you have both left the old one and right the new one. Our intention was to improve the overview about the selection itself as well as show as much information about the different kinds of the configuration, for instance label and description for each entry. Furthermore we use the dialog you already know from the component element selection for the dataset, attribute and measurement selection as well. You read it right, its additional possible to select between different attributes and measures.
 
 These small icons you see in the new sidebar are from the [Semicon project](https://github.com/k00ni/semicon#semicon)!
+
+[Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=3&state=closed) is a list of all solved issues in this milestone.
 
 ## v0.6
 
@@ -22,6 +35,8 @@ And there is now a more or less complete test suite on server- and client side.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.6_legendObservations.png)
 
+[Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=4&state=closed) and [here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=2&state=closed) are lists of all solved issues in this milestone.
+
 ## v0.5
 
 Major topic was to rewrite the code to make it easier to adapt for further improvements. For that, we used [TypeScript](http://www.typescriptlang.org/) to write our JavaScript code. It is a new technology and language developed by Microsoft which contains JavaScript as a subset and provides a couple of really usefully features, for instance a clean class handling: hierarchies, extends, interfaces, no Object shoving anymore! We used that to create a couple of classes to handle our communication with the server. [DataSet.ts](https://github.com/AKSW/cubeviz.ontowiki/blob/v0.5/static/typescript/src/classes/DataSet.ts) is one of these and loads datasets for a given data structure definition. 
@@ -29,3 +44,5 @@ Major topic was to rewrite the code to make it easier to adapt for further impro
 Furthermore we added a chart selector to the user interface. With that you are able to switch between different visualizations for the same bunch of data.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.5_IndexActionScreenshot.png)
+
+[Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=1&state=closed) is a list of all solved issues in this milestone.
