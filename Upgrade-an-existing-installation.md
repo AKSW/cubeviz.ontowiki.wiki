@@ -32,8 +32,6 @@ Major points for incompatibilities:
 ## Upgrade from _0.5_ to _0.6_
 
 ### ChartConfig.js (Please have a look into ChartConfig.js.dist for a working version)
-* **Removed** 
-  * *nothing*
 * **Moved**
   * Entry of **defaultValue** moved the values entry. Add **isDefault** property to this element, which is the default one. In the following a code snippet to show you the change:
 ```
