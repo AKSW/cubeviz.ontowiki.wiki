@@ -6,6 +6,19 @@ Major points for incompatibilities:
 
 ## Upgrade from _0.7_ to _0.8_
 
+* **Added**
+  * **doap.n3-dist** - There are two more options to activate or deactivate certain parts of CubeViz: analyze tool and export of current data selection. These new lines can be found around line 28 and looks like: 
+
+```
+  #
+  # Activate / deactivate certain functionalities
+  #     true  = activated
+  #     false = deactivated
+  #
+  :useAnalyzeTool "true"^^xsd:boolean ;
+  :useExport "true"^^xsd:boolean .
+```
+
 * **Changed**
   * **doap.n3-dist** - It contains queries and layout information for **analyze action**. So simply override your doap.n3 with new doap.n3-dist, except you made some changes than save these and copy them into the new doap.n3.
 
