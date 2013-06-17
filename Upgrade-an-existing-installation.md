@@ -4,6 +4,11 @@ Major points for incompatibilities:
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
 
+## Upgrade from _v0.8_ to _0.9_
+
+* **Added**
+  * **doap.n3-dist** - added **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade section](https://github.com/AKSW/cubeviz.ontowiki/wiki/_preview#upgrade-from-07-to-08)
+
 ## Upgrade from _0.7_ to _0.8_
 
 * **Added**
