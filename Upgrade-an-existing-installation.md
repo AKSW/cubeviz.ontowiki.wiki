@@ -7,7 +7,7 @@ Major points for incompatibilities:
 ## Upgrade from _v0.8_ to _0.9_
 
 * **Added**
-  * **doap.n3-dist** - added **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade section](https://github.com/AKSW/cubeviz.ontowiki/wiki/_preview#upgrade-from-07-to-08)
+  * **doap.n3-dist** - added **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade chapter](https://github.com/AKSW/cubeviz.ontowiki/wiki/_preview#upgrade-from-07-to-08))
 
 ## Upgrade from _0.7_ to _0.8_
 
