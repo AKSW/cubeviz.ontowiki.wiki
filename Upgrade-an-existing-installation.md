@@ -8,7 +8,7 @@ Major points for incompatibilities:
 
 * **Added**
   * **doap.n3-dist**:
-      * **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade chapter](https://github.com/AKSW/cubeviz.ontowiki/wiki/_preview#upgrade-from-07-to-08))
+      * **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade chapter](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation#upgrade-from-07-to-08))
       * **titleHelperLimit** to give you the possibility to limit the number of triples used in TitleHelper. It is a class to gather nice labels for a given resource, but if the number of resources is too high, it can really slow down your system. Good value is 1000
 
 ## Upgrade from _0.7_ to _0.8_
