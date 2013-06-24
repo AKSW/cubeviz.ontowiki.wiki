@@ -10,6 +10,7 @@ Major points for incompatibilities:
   * **doap.n3-dist**:
       * **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade chapter](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation#upgrade-from-07-to-08))
       * **titleHelperLimit** to give you the possibility to limit the number of triples used in TitleHelper. It is a class to gather nice labels for a given resource, but if the number of resources is too high, it can really slow down your system. Good value is 1000
+      * **uiUseDataSetInsteadOfModel** - If it is set to true, replace model label by data set label in visualization view (index action)
 
 ## Upgrade from _0.7_ to _0.8_
 
