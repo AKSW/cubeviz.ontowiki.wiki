@@ -14,7 +14,7 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 ### Install, setup and upgrade
 * [**Requirements**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) - This component requires some particular software. Please read this section if you want to setup CubeViz or thinking about to upgrade it
 * [**Installation and configuration**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
-* [**Upgrade an existing installation**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) - Please read it, when you make a jump to a new release, such as v0.5 to v0.6!
+* [**Upgrade an existing installation**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) - Please read it in case you wanna upgrade your existing installation.
 * [**About releases**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/About-releases) - It contains information about your major releases, whats new, new features, ... may have a look?
 
 ## Customize CubeViz
