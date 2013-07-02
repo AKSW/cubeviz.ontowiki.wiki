@@ -19,7 +19,7 @@ Major points for incompatibilities:
       * **uiUseDataSetInsteadOfModel** - If it is set to true, replace model label by data set label in visualization view (index action)
 
 * **Changed**:
-  * changed the generation of DATA and UI hashes, so all the old hashes are no longer valid in 0.9 and will be regenerated if necessary.
+  * generation of DATA and UI hashes, so all the old hashes are no longer valid in 0.9 and will be regenerated if necessary.
 
 ## Upgrade from _0.7_ to _0.8_
 
