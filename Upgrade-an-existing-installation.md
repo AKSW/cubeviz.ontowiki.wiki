@@ -6,6 +6,12 @@ Major points for incompatibilities:
 
 ## Upgrade from _v0.8_ to _0.9_
 
+#### OntoWiki
+
+* you have to **upgrade** your **Erfurt library** which is located under OntoWiki/libraries/Erfurt. Use the **latest develop** version, by checkout it out manually, which has to be at least 1.6or higher. If you use the Debian package, have a look according OntoWiki/Erfurt information which are the latest versions.
+
+#### CubeViz
+
 * **Added**
   * **doap.n3-dist**:
       * **showAnalyzeToolDataSets** (can be true or false) next to useAnalyzeTool (for more info see added section in [0.8 upgrade chapter](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation#upgrade-from-07-to-08))
