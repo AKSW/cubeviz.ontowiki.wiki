@@ -18,6 +18,9 @@ Major points for incompatibilities:
       * **titleHelperLimit** to give you the possibility to limit the number of triples used in TitleHelper. It is a class to gather nice labels for a given resource, but if the number of resources is too high, it can really slow down your system. Good value is 1000
       * **uiUseDataSetInsteadOfModel** - If it is set to true, replace model label by data set label in visualization view (index action)
 
+* **Changed**:
+  * changed the generation of DATA and UI hashes, so all the old hashes are no longer valid in 0.9 and will be regenerated if necessary.
+
 ## Upgrade from _0.7_ to _0.8_
 
 * **Added**
