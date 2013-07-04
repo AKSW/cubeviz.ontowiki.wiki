@@ -22,7 +22,7 @@ Major points for incompatibilities:
   * generation of DATA and UI hashes, so all the old hashes are no longer valid in 0.9 and will be regenerated if necessary.
 
 * **Removed**: 
-  * file typescript/src/Model/DataCube/**Attribute.ts** > moved their implementation to typescript/src/Model/DataCube/**Component.ts**, because an attribute is a component in the end. Now its more clear and closer to the specification
+  * file typescript/src/Model/DataCube/ **Attribute.ts** > moved their implementation to typescript/src/Model/DataCube/ **Component.ts**, because an attribute is a component in the end. Now its more clear and closer to the specification
 
 ## Upgrade from _0.7_ to _0.8_
 
