@@ -8,7 +8,7 @@ Major points for incompatibilities:
 
 #### OntoWiki
 
-* you have to **upgrade** your **Erfurt library** which is located under OntoWiki/libraries/Erfurt. Use the **latest develop** version, by checkout it out manually, which has to be at least 1.6 or higher. If you use the Debian package, have a look according OntoWiki/Erfurt information which are the latest versions.
+* you have to **upgrade** your **Erfurt library** which is located under OntoWiki/libraries/Erfurt. Use the **latest develop** version, by checkout it out manually, which has to be at least 1.6 or higher. If you use the Debian package, have a look to according OntoWiki/Erfurt information what are the latest supported versions.
 
 #### CubeViz
 
