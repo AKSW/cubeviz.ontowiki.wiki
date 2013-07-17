@@ -14,8 +14,9 @@ Here a screenshot containing UI-parts of all these features:
 
 Do not let yourself fooled, we named the slice-and-dice field _dataset filter_ because its more intuitive as _materialized slices_.
 
-[Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) is a list of all solved issues in this milestone.
-
+**Jump to:**
+* [**Solved issues**](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) in this milestone
+* [**Download page**](https://github.com/AKSW/cubeviz.ontowiki/releases/tag/0.8.1)
 
 ## v0.7
 
