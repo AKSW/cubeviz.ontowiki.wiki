@@ -1,6 +1,12 @@
 From time to time we release a new version of CubeViz. In each version we focused on few parts to enhance. Here you will find general information about every major release. Please read page [**Upgrade an existing installation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) if you plan to upgrade your version.
 
-## v0.8
+## 1.0
+
+* add support for serviceUrl parameter (important, if you wanna use [sparqlservices](https://github.com/AKSW/sparqlservices.ontowiki) extension)
+
+## 0.9
+
+## 0.8
 
 In this release we concentrated us on a few particular features:
 
@@ -18,7 +24,7 @@ Do not let yourself fooled, we named the slice-and-dice field _dataset filter_ b
 * [**Solved issues**](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=5&state=closed) in this milestone
 * [**Download page**](https://github.com/AKSW/cubeviz.ontowiki/releases/tag/0.8.1)
 
-## v0.7
+## 0.7
 
 First, we concentrated us on a fully translation. From now on CubeViz is fully translated and can be easily extend to further languages. After that we heavily face lift the left sidebar.
 
@@ -30,7 +36,7 @@ These small icons you see in the new sidebar are from the [Semicon project](http
 
 [Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=3&state=closed) is a list of all solved issues in this milestone.
 
-## v0.6
+## 0.6
 
 All user interface parts were visually reworked to improve the user experience. For that, we added a couple of icons, click to see help texts or meta data about the related resource. Another change was restructuring the user interface and add new items, for instance sort buttons (sort by alphabet or check status) in component dialog. Additionally we added a legend at the bottom of the visualization to let the user see, what the selected configuration is. There are information about the component elements itself, but also for the retrieved observations.
 
@@ -44,7 +50,7 @@ And there is now a more or less complete test suite on server- and client side.
 
 [Here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=4&state=closed) and [here](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=2&state=closed) are lists of all solved issues in this milestone.
 
-## v0.5
+## 0.5
 
 Major topic was to rewrite the code to make it easier to adapt for further improvements. For that, we used [TypeScript](http://www.typescriptlang.org/) to write our JavaScript code. It is a new technology and language developed by Microsoft which contains JavaScript as a subset and provides a couple of really usefully features, for instance a clean class handling: hierarchies, extends, interfaces, no Object shoving anymore! We used that to create a couple of classes to handle our communication with the server. [DataSet.ts](https://github.com/AKSW/cubeviz.ontowiki/blob/v0.5/static/typescript/src/classes/DataSet.ts) is one of these and loads datasets for a given data structure definition. 
 
