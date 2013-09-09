@@ -6,6 +6,11 @@ From time to time we release a new version of CubeViz. In each version we focuse
 
 ## 0.9
 
+Improving performance was the biggest issue. The developers of OntoWiki and Erfurt worked hard to speed up the Object- and QueryCache as well as the TitleHelper. Because of that, CubeViz now relies more on these technologies to handle database queries and store results. That means, CubeViz reuses results as much as possible which partly (dramatically) decreases the number of database queries.
+
+**Jump to:**
+* [**Solved issues**](https://github.com/AKSW/cubeviz.ontowiki/issues?milestone=6&page=1&state=closed)
+
 ## 0.8
 
 In this release we concentrated us on a few particular features:
