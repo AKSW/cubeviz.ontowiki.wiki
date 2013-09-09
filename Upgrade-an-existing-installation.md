@@ -4,7 +4,7 @@ Major points for incompatibilities:
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
 
-## Upgrade from _v0.8_ to _0.9_
+## Upgrade from _0.8_ to _0.9_
 
 #### OntoWiki
 
