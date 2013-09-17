@@ -28,4 +28,16 @@ It provides you the possibility to configure the element which is related to the
 
 These buttons helps you to do not get lost by sorting the elements and de-/select them. Below these buttons there is the main part of the window: the element list. There is one entry for one element with its title. If you hover over one entry, you will see its URI as tool tip. 
 
-Below the list of entries there are two button on the right side. The Cancel button closes the window without change the dataselection, but the other one will update the dataselection according to what you changed here.
+Below the list of entries there are two button on the right side. The Cancel button closes the window without change the data selection, but the other one will update the data selection according to what you changed here.
+
+## Exploration and visualization area
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/UserInterfaceAreas.png)
+
+After you chose a certain data selection in the left sidebar and pressed update chart, you will (hopefully) see a fancy visualization. The structure of the exploration and visualization area is illustrate in the image above. 
+
+There are four areas:
+
+* **Head area** - Contains title of selected model and a link, which opens a window containing more information about the model
+* **Visualization** - Fills the most space on the screen. It visualize the given observations in a certain way, for instance as a bar chart.
+* **Visualization selector** - It provides a mechanism to alter the visualization, if you want. Furthermore you can configure the current visualization, for instance switching the axes or set a logarithmic scale. But the last point depends on the provided configuration. If you want to play around with these, have a look into the ChartConfig.js in the main folder.
