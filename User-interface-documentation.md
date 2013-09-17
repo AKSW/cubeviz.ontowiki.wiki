@@ -41,3 +41,4 @@ There are four areas:
 * **Head area** - Contains title of selected model and a link, which opens a window containing more information about the model
 * **Visualization** - Fills the most space on the screen. It visualize the given observations in a certain way, for instance as a bar chart.
 * **Visualization selector** - It provides a mechanism to alter the visualization, if you want. Furthermore you can configure the current visualization, for instance switching the axes or set a logarithmic scale. But the last point depends on the provided configuration. If you want to play around with these, have a look into the ChartConfig.js in the main folder.
+* **Legend** - It provides a list of all retrieved observations according to the data selection. Furthermore it also provides a couple of functions to explore and interact with the data.
