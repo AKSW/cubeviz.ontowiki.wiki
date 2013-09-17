@@ -79,7 +79,7 @@ Your local [**doap.n3**](https://github.com/AKSW/cubeviz.ontowiki/blob/master/do
 :context "production"^^xsd:string ;
 ```
 
-The syntax of the file is [**Notation3**](http://en.wikipedia.org/wiki/Notation3). This line says that CubeViz runs in the **production** context. Which means, that there is **NO** console output and a couple of other things. In a nutshell: you hide as much as possible of the problems or warnings that may occur while using CubeViz.
+The syntax of the file is [**Notation3**](http://en.wikipedia.org/wiki/Notation3). This line says that CubeViz runs in the **production** context. Which means, that there is **NO** console output and a couple of other things. In a nutshell: CubeViz hidse as much as possible of the problems and warnings that may appear while using it.
 
 But as a developer you want to know such things. So, change the line to this one:
 
