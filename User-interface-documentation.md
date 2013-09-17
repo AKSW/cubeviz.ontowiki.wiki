@@ -42,3 +42,7 @@ There are four areas:
 * **Visualization** - Fills the most space on the screen. It visualize the given observations in a certain way, for instance as a bar chart.
 * **Visualization selector** - It provides a mechanism to alter the visualization, if you want. Furthermore you can configure the current visualization, for instance switching the axes or set a logarithmic scale. But the last point depends on the provided configuration. If you want to play around with these, have a look into the ChartConfig.js in the main folder.
 * **Legend** - It provides a list of all retrieved observations according to the data selection. Furthermore it also provides a couple of functions to explore and interact with the data.
+
+### Visualization selector
+
+Its purpose is to provide you different points of view on the data. Additionally, you can adapt the visualization in a several ways, depending on the configuration. CubeViz shows only options which fits with the data selection, because available charts can visualize only data with a certain amount of multiple dimensions.
