@@ -7,9 +7,11 @@ You need a running OntoWiki instance with Virtuoso backend. If thats the case fo
 * [Setup OntoWiki for Developer](https://github.com/AKSW/OntoWiki/wiki/SetupDevelopers)
 * [Setup OntoWiki for Users, more information about the installation](https://github.com/AKSW/OntoWiki/wiki/GetOntowikiUsers)
 
-Your OntoWiki should be in **branch master**. Please read [About pages](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-releases) and [Requirements](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) to be sure that your machine fits the requirements.
+Your OntoWiki should be in **branch master**.
 
 ## CubeViz
+
+Before you start, please read [About pages](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-releases) and [Requirements](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) to be sure that your machine fits the requirements. 
 
 Lets assume that you have a running OntoWiki instance. Open the terminal and switch to **extensions** folder of your (previously) installed OntoWiki.
 
