@@ -21,3 +21,5 @@ Download the related archive to the chosen release and unpack it. Now you should
 After unpack the archive there has to be a folder called **cubeviz**, which contains the files above. Move this folder to the **extensions** folder of your OntoWiki installation. If your OntoWiki is located under **/var/www/ontowiki**, than the extensions folder is right here: **/var/www/ontowiki/extensions**.
 
 Just move the cubeviz-folder there and remove all files from **/var/www/ontowiki/cache**, to force OntoWiki to check for new extensions.
+
+That's it. Usually there is nothing more to do. If you want to configure your CubeViz or play around with the visualizations please have a look into the **ChartConfig.js** or **doap.n3** files, located in the root folder of cubeviz-folder.
