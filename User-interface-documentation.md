@@ -36,7 +36,7 @@ Facet-oriented search means, that an user set filters (facets) and approximates 
 
 The DataCube vocabulary provides a couple of possibilities to serve the facet-oriented approach. The first one are slices. A slice is a certain configuration of dimensions and their elements. CubeViz provides a slice selection in the left sidebar to enable their usage. 
 
-Another possibility is the selection of certain dimension elements, which is the usually approach. Based on the DataCube vocabulary, dimensions identify observations, which is similar to the URI-concept of RDF.
+Another possibility is the selection of certain dimension elements, which is the usually approach. Based on the DataCube vocabulary, dimensions identify observations, which is similar to the URI-concept of RDF. So, by change the selection of dimension elements you directly change the collection of retrieved observations.
 
 ## Exploration and visualization area
 
