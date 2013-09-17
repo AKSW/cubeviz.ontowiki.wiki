@@ -14,18 +14,9 @@ It contains cutting edge features. Wanna play around with new hot features, than
 
 These tags provided outdated branch states and are only for the history-books. There is **no** further development in here!
 
-Tag: **0.8**
-
-Tag: **0.7**
-
-Tag: **0.6**
-
-Tag: **0.5**
-
-Tag: **archive/refactoredPrototype**
-
-Backup of the version from Open Data Portal project
-
-Tag: **archive/serverSidePrototype**
-
-Backup of the version from Tom-Michael Hesse, for his master thesis.
+* Tag: **0.8**
+* Tag: **0.7**
+* Tag: **0.6**
+* Tag: **0.5**
+* Tag: **archive/refactoredPrototype** - Backup of the version from Open Data Portal project
+* Tag: **archive/serverSidePrototype** - Backup of the version from Tom-Michael Hesse, for his master thesis.
