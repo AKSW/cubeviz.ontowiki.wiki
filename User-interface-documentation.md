@@ -13,5 +13,10 @@ Lets start with the left sidebar, the main entry point to start CubeViz. Further
   * left button provides a link to share the dataselection with other people
   * right button leads to the visualization or updates it
 
+For a real world example, please have a look here:
+
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LeftSidebar.png)
 
+If you want to change, for instance, one of the dimension selection, you have to click to the related **change**-button of a dimension. That leads you to window, which provides a dimension element selection. 
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/DimensionElementDialog.png)
