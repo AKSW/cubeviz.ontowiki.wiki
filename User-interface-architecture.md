@@ -84,6 +84,3 @@ Using the proxy-function of jQuery enables to set the related view as callee. So
 The following illustration shows how the event system and view interaction works. The example is based on the left sidebar. You see a list of six views which are together the dataselection module. That module is represented by an application instance, which manages these six views. In the example illustration, the event onChange_selectedDS was triggered using function _triggerGlobalEvent_. First the event was triggered and afterwards, the application calls the event handler for all registered views. This will result in a full reload of the left sidebar.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ApplicationViewInteraction.png)
-
-TODO
-* overview from masterthesis
