@@ -61,6 +61,19 @@ this.bindGlobalEvents([
 
 In this example bindGlobalEvents gets one object, which registers the function *onStart_application* of the related View for the global event *onStart_application*. Usually, you use the same name for event handler and event name.
 
+Internally, CubeViz attaches global events to the application instance using on-function of jQuery. Here the related code:
+
+```
+/*
+ *  event object example:
+ *  ---------------------
+ *  {
+       name:      onChange_visualizationName
+ *     handler:   function(event, data){...}
+ *  }
+ */
+$(self).on(event.name, $.proxy(event.handler, callee));
+```
 
 TODO
 * overview from masterthesis
