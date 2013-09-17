@@ -34,9 +34,9 @@ A view represents a certain part of the user interface and acts like a view and 
 
 On the other hand, a model represents a certain part of the business logic. A view uses the models to gather information or do something else, almost like in MVC-pattern. 
 
-In CubeViz there is a class *CubeViz_View_Application*. It is located in folder [*typescript/src/Model/CubeViz/View*](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src/Model/CubeViz/View) and manages view instances. Furthermore it provides a mechanism to enable communication between the views. That was not possible in Backbonejs, each View is autarchical and acts without taking care of the other views. But the mentioned class group several views together and provides function to enable catching events triggered by foreign views. An instance of CubeViz_View_Application has to group a certain amount of views, which represents a semantic group. For instance, the user interface of the left sidebar consists of several views, together they form the left sidebar.
+In CubeViz there is a class [CubeViz_View_Application](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Application.ts). It is located in folder [*typescript/src/Model/CubeViz/View*](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src/Model/CubeViz/View) and manages view instances. Furthermore it provides a mechanism to enable communication between the views. That was not possible in Backbonejs, each View is autarchical and acts without taking care of the other views. But the mentioned class group several views together and provides function to enable catching events triggered by foreign views. An instance of CubeViz_View_Application has to group a certain amount of views, which represents a semantic group. For instance, the user interface of the left sidebar consists of several views, together they form the left sidebar.
 
-Each view has to be derived from class CubeViz_View_Abstract. It provides a couple of functions which helps the View to interact with the application and other views.
+Each view has to be derived from class [CubeViz_View_Abstract](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts). It provides a couple of functions which helps the View to interact with the application and other views.
 
 ### Event handling
 
@@ -45,12 +45,12 @@ The event handling is basically the same as in Backbonejs, but in CubeViz there 
 A local one shows only in the view itself, but a global event is getting triggered by one of the views of the application and all registered views getting informed about that. That means, a view can trigger local events which are only acts in itself or trigger a global event. 
 
 To setup global event there are these functions, which are part of [CubeViz_View_Abstract](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts):
-* bindGlobalEvents
-* triggerGlobalEvent 
+* [bindGlobalEvents](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L47)
+* [triggerGlobalEvent](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L122) 
 
 #### Bind global event
 
-Function *bindGlobalEvents* gets a list of objects, which specify the event name and the related event handler. Here an example:
+Function [bindGlobalEvents](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L47) gets a list of objects, which specify the event name and the related event handler. Here an example:
 
 ```
 this.bindGlobalEvents([
