@@ -46,3 +46,9 @@ There are four areas:
 ### Visualization selector
 
 Its purpose is to provide you different points of view on the data. Additionally, you can adapt the visualization in a several ways, depending on the configuration. CubeViz shows only options which fits with the data selection, because available charts can visualize only data with a certain amount of multiple dimensions.
+
+### Visualization
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/Visualization.png)
+
+As mentioned before, a visualization is a certain point of view on the data. In CubeViz the visualization has the aspiration of given the user a new impression of his data selection, but honestly, that's rarely the case. However, the visualization is provided by two different libraries: [HighCharts](http://www.highcharts.com/products/highcharts) and [D3.js](http://d3js.org/). CubeViz was designed to enable the usage of any library as long as there is a proxy class, which connects the backend with the visualization itself. 
