@@ -24,8 +24,10 @@ Just move the cubeviz-folder there and remove all files from **/var/www/ontowiki
 
 That's it. Usually there is nothing more to do. If you want to configure your CubeViz or play around with the visualizations please have a look into the **ChartConfig.js** or **doap.n3** files, located in the root folder of cubeviz-folder.
 
-### Start CubeViz
+## Start CubeViz
 
-To *start* CubeViz, you have to select a model which contains valid DataCube information. 
+To *start* CubeViz, you have to select a model which contains valid DataCube information. After you selected it, the page reloads and you will see something like this:
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/screenshotModelSelectionCubeVizSidebar0.9.png)
+
+This example based on the Scoreboard DataCube 2012. Now you can set your facets and explore the data by click to **update chart**.
