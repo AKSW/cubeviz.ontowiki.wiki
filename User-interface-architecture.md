@@ -77,5 +77,9 @@ $(self).on(event.name, $.proxy(event.handler, callee));
 
 Using the proxy-function of jQuery enables to set the related view as callee. So if you are using the keyword *this* in the event handler, you will be located in the related view and so be able to use its functions. Altogether, there are only a handful functions which provide these event functionality but everything relies on jQuery functions such as $.on or $.off.
 
+The following illustration shows how the event system and view interaction works. The example is based on the left sidebar. You see a list of six views which are together the dataselection module. That module is represented by an application instance which manages these six views. In the example illustration, the event onChange_selectedDS was triggered. First the event was triggered and afterwards, the application calls the event handler for all registered views. This will result in a full reload of the left sidebar.
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ApplicationViewInteraction.png)
+
 TODO
 * overview from masterthesis
