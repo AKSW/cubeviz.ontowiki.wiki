@@ -21,3 +21,7 @@ The part of OntoWiki is heavily used by each component. Here a component provide
 ## User Interface Illustrations
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/cubevizTwoPrimaryUserInterfaces.png)
+
+This image illustrates two of CubeViz user interfaces. On the left side there is the interface for exploration and visualization of DataCube information. It uses the left sidebar and the content area.
+
+On the right side you see an illustration of the analyze user interface, which gives you an overview about a certain DataCube and if it fits the Check Constraints.
