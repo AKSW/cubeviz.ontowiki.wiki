@@ -42,7 +42,24 @@ Each view has to be derived from class CubeViz_View_Abstract. It provides a coup
 
 The event handling is basically the same as in Backbonejs, but in CubeViz there are two types of events: local and global events.
 
-A local one shows only in the view itself. On the other hand, a global event appears in the related application and is accessible by all views, if they are attached to it.
+A local one shows only in the view itself, but a global event is getting triggered by one of the views of the application and all registered views getting informed about that. That means, a view can trigger local events which are only acts in itself or trigger a global event. 
+
+To setup global event there are these functions, which are part of CubeViz_View_Abstract:
+* bindGlobalEvents
+* triggerGlobalEvent 
+
+Function *bindGlobalEvents* gets a list of objects, which specify the event name and the related event handler. Here an example:
+
+```
+this.bindGlobalEvents([
+   {
+      name:    "onStart_application",
+      handler: this.onStart_application
+   }
+]);
+```
+
+In this example bindGlobalEvents gets one object, which registers the function *onStart_application* of the related View for the global event *onStart_application*. Usually, you use the same name for event handler and event name.
 
 
 TODO
