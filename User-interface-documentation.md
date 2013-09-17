@@ -30,6 +30,14 @@ These buttons helps you to do not get lost by sorting the elements and de-/selec
 
 Below the list of entries there are two button on the right side. The Cancel button closes the window without change the data selection, but the other one will update the data selection according to what you changed here.
 
+### About facet-oriented search
+
+Facet-oriented search means, that an user set filters (facets) and approximates his target step by step. This type of search does not limit you by set senseless restrictions, but let the data itself be the search mask. 
+
+The DataCube vocabulary provides a couple of possibilities to serve the facet-oriented approach. The first one are slices. A slice is a certain configuration of dimensions and their elements. CubeViz provides a slice selection in the left sidebar to enable their usage. 
+
+Another possibility is the selection of certain dimension elements, which is the usually approach. Based on the DataCube vocabulary, dimensions identify observations, which is similar to the URI-concept of RDF.
+
 ## Exploration and visualization area
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/UserInterfaceAreas.png)
