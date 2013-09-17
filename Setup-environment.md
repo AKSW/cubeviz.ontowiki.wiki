@@ -50,6 +50,19 @@ Usually its not required to add further TypeScript files. But you can add your o
   * typescript/src/ **View**
 * **Test.txt** - For test purpose only. It contains a couple of test cases for the user interface to execute directly in the browser using console.
 
+### Folder purposes
+
+#### Model Folder
+
+It contains the business logic of CubeViz. It is divided into the folder CubeViz and DataCube, both providing different types of functions.
+
+**CubeViz folder** contains classes to setup and run the application itself. Here is a list of the most important parts:
+* View and Application related classes, but _not_ the views itself
+* Setup and run Visualizations using foreign libraries such as HighCharts
+* some classes providing helpful tools
+
+**DataCube folder** contains elements which represent elements of the DataCube vocabulary. Each class contains functionality to interact with the PHP-backend using AJAX.  
+
 ## Set context in doap.n3
 
 Your local [**doap.n3**](https://github.com/AKSW/cubeviz.ontowiki/blob/master/doap.n3-dist) contains the configuration for your CubeViz installation. As default, it contains the following line:
