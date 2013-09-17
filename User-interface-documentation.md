@@ -1,0 +1,1 @@
+Here you will get an overview about the main parts of CubeViz's user interface.
