@@ -96,7 +96,7 @@ Object {data: Object, ui: Object, backend: Object}
 
 Its the application object for CubeViz and contains everything to make it run. For more information about this have a look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture). 
 
-## PHP, Zend Framework and the backend
+## MVC related information (PHP, Zend)
 
 Because CubeViz is an extension of OntoWiki, the whole backend is written in PHP, using [Zend Framework](http://framework.zend.com/) (1.x).
 
