@@ -25,3 +25,13 @@ The part of OntoWiki is heavily used by each component. Here a component provide
 This image illustrates two of CubeViz user interfaces. On the left side there is the interface for exploration and visualization of DataCube information. It uses the left sidebar and the content area.
 
 On the right side you see an illustration of the analyze user interface, which gives you an overview about a certain DataCube and if it fits the Check Constraints. This user interface only uses the content area, but if you previously selected a model containing DataCube information, you will see the left sidebar, as in the exploration and visualization part, as well.
+
+## Internal organization
+
+Inspired by BackboneJs, CubeViz uses a similar architecture to manage the parts of the user interface. Basically, there are two types of elements: views and models. 
+
+A view represents a certain part of the user interface and acts like a view and controller from the MVC-pattern. It interacts with the user, display data and trigger events, if necessary. 
+
+On the other hand, a model represents a certain part of the business logic. A view uses the models to gather information or do something else, almost like in MVC-pattern. 
+
+In CubeViz there is a class *CubeViz_View_Application*. It is located in folder *typescript/src/CubeViz/View* and manages view instances. Furthermore it provides a mechanism to enable communication between the views. That was not possible in Backbonejs, each View is autarchical and acts without taking care of the other views. But the mentioned class group several views together and provides function to enable catching events triggered by foreign views. An instance of CubeViz_View_Application has to group a certain amount of views, which represents a semantic group. For instance, the user interface of the left sidebar consists of several views, together they form the left sidebar.
