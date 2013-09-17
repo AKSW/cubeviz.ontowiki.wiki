@@ -99,3 +99,7 @@ Its the application object for CubeViz and contains everything to make it run. F
 ## PHP, Zend Framework and the backend
 
 Because CubeViz is an extension of OntoWiki, the whole backend is written in PHP, using [Zend Framework](http://framework.zend.com/) (1.x).
+
+Related files are 
+* [CubevizController.php](https://github.com/AKSW/cubeviz.ontowiki/blob/master/CubevizController.php) - The heart of the backend which handles all the user input
+* [DataselectionModule.php](https://github.com/AKSW/cubeviz.ontowiki/blob/master/DataselectionModule.php) - Coordinates the interaction between the user an the data selection user interface
