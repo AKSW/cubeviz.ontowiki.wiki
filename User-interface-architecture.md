@@ -75,7 +75,7 @@ Internally, CubeViz attaches global events to the application instance using on-
 $(self).on(event.name, $.proxy(event.handler, callee));
 ```
 
+Using the proxy-function of jQuery enables to set the related view as callee. So if you are using the keyword *this* in the event handler, you will be located in the related view and so be able to use its functions. Altogether, there are only a handful functions which provide these event functionality but everything relies on jQuery functions such as $.on or $.off.
+
 TODO
 * overview from masterthesis
-* using jQuery event system (on off) > lightweight functions
-* how attach event
