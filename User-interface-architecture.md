@@ -44,7 +44,7 @@ The event handling is basically the same as in Backbonejs, but in CubeViz there 
 
 A local one shows only in the view itself, but a global event is getting triggered by one of the views of the application and all registered views getting informed about that. That means, a view can trigger local events which are only acts in itself or trigger a global event. 
 
-To setup global event there are these functions, which are part of CubeViz_View_Abstract:
+To setup global event there are these functions, which are part of [CubeViz_View_Abstract](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts):
 * bindGlobalEvents
 * triggerGlobalEvent 
 
@@ -61,7 +61,7 @@ this.bindGlobalEvents([
 ]);
 ```
 
-In this example bindGlobalEvents gets one object, which registers the function *onStart_application* of the related View for the global event *onStart_application*. Usually, you use the same name for event handler and event name.
+In this example [bindGlobalEvents](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L47) gets one object, which registers the function *onStart_application* of the related View for the global event *onStart_application*. Usually, you use the same name for event handler and event name.
 
 Internally, CubeViz attaches global events to the application instance using on-function of jQuery. Here the related code:
 
@@ -81,6 +81,6 @@ Using the proxy-function of jQuery enables to set the related view as callee. So
 
 #### Trigger global event
 
-The following illustration shows how the event system and view interaction works. The example is based on the left sidebar. You see a list of six views which are together the dataselection module. That module is represented by an application instance, which manages these six views. In the example illustration, the event onChange_selectedDS was triggered using function _triggerGlobalEvent_. First the event was triggered and afterwards, the application calls the event handler for all registered views. This will result in a full reload of the left sidebar.
+The following illustration shows how the event system and view interaction works. The example is based on the left sidebar. You see a list of six views which are together the dataselection module. That module is represented by an application instance, which manages these six views. In the example illustration, the event onChange_selectedDS was triggered using function [triggerGlobalEvent](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L122). First the event was triggered and afterwards, the application calls the event handler for all registered views. This will result in a full reload of the left sidebar.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ApplicationViewInteraction.png)
