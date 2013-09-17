@@ -35,3 +35,17 @@ A view represents a certain part of the user interface and acts like a view and 
 On the other hand, a model represents a certain part of the business logic. A view uses the models to gather information or do something else, almost like in MVC-pattern. 
 
 In CubeViz there is a class *CubeViz_View_Application*. It is located in folder [*typescript/src/Model/CubeViz/View*](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src/Model/CubeViz/View) and manages view instances. Furthermore it provides a mechanism to enable communication between the views. That was not possible in Backbonejs, each View is autarchical and acts without taking care of the other views. But the mentioned class group several views together and provides function to enable catching events triggered by foreign views. An instance of CubeViz_View_Application has to group a certain amount of views, which represents a semantic group. For instance, the user interface of the left sidebar consists of several views, together they form the left sidebar.
+
+Each view has to be derived from class CubeViz_View_Abstract. It provides a couple of functions which helps the View to interact with the application and other views.
+
+### Event handling
+
+The event handling is basically the same as in Backbonejs, but in CubeViz there are two types of events: local and global events.
+
+A local one shows only in the view itself. On the other hand, a global event appears in the related application and is accessible by all views, if they are attached to it.
+
+
+TODO
+* overview from masterthesis
+* using jQuery event system (on off) > lightweight functions
+* how attach event
