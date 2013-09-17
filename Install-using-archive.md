@@ -23,3 +23,9 @@ After unpack the archive there has to be a folder called **cubeviz**, which cont
 Just move the cubeviz-folder there and remove all files from **/var/www/ontowiki/cache**, to force OntoWiki to check for new extensions.
 
 That's it. Usually there is nothing more to do. If you want to configure your CubeViz or play around with the visualizations please have a look into the **ChartConfig.js** or **doap.n3** files, located in the root folder of cubeviz-folder.
+
+### Start CubeViz
+
+To *start* CubeViz, you have to select a model which contains valid DataCube information. 
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/screenshotModelSelectionCubeVizSidebar0.9.png)
