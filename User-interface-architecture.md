@@ -1,2 +1,3 @@
-### integration into the frontend
-### backbone.js
+CubeViz has a certain architecture which is inspired by MVC pattern and [BackboneJs](backbonejs.org). On this page you will find an overview about how CubeViz is integrate into OntoWiki and about its architecture.
+
+## Integration into OntoWiki
