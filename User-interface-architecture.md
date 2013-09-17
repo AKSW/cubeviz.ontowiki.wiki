@@ -6,4 +6,76 @@ CubeViz has a certain architecture which is inspired by MVC pattern and [Backbon
 
 OntoWiki's standard theme is divided into three areas: the sidebar, head area and content area. The following description is related to OntoWiki 0.9.10.
 
-Sidebar contains modules which were registered by components. CubeViz uses sidebar to register a module which provides an user interface to configure facets for the exploration.
+#### Sidebar
+
+It contains modules which were registered by components. CubeViz uses sidebar to register a module which provides an user interface to configure facets for the exploration.
+
+#### Head Area
+
+CubeViz add a couple of items to the main menu. Each item is basically a link to a certain area of CubeViz. 
+
+#### Content Area
+
+The part of OntoWiki is heavily used by each component. Here a component provides their user interfaces and interacts with an user. CubeViz uses this area to provide visualization and exploration tools.
+
+## User Interface Illustrations
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/cubevizTwoPrimaryUserInterfaces.png)
+
+This image illustrates two of CubeViz user interfaces. On the left side there is the interface for exploration and visualization of DataCube information. It uses the left sidebar and the content area.
+
+On the right side you see an illustration of the analyze user interface, which gives you an overview about a certain DataCube and if it fits the Check Constraints. This user interface only uses the content area, but if you previously selected a model containing DataCube information, you will see the left sidebar, as in the exploration and visualization part, as well.
+
+## Internal organization
+
+Inspired by BackboneJs, CubeViz uses a similar architecture to manage the parts of the user interface. Basically, there are two types of elements: views and models. 
+
+A view represents a certain part of the user interface and acts like a view and controller from the MVC-pattern. It interacts with the user, display data and trigger events, if necessary. 
+
+On the other hand, a model represents a certain part of the business logic. A view uses the models to gather information or do something else, almost like in MVC-pattern. 
+
+In CubeViz there is a class *CubeViz_View_Application*. It is located in folder [*typescript/src/Model/CubeViz/View*](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src/Model/CubeViz/View) and manages view instances. Furthermore it provides a mechanism to enable communication between the views. That was not possible in Backbonejs, each View is autarchical and acts without taking care of the other views. But the mentioned class group several views together and provides function to enable catching events triggered by foreign views. An instance of CubeViz_View_Application has to group a certain amount of views, which represents a semantic group. For instance, the user interface of the left sidebar consists of several views, together they form the left sidebar.
+
+Each view has to be derived from class CubeViz_View_Abstract. It provides a couple of functions which helps the View to interact with the application and other views.
+
+### Event handling
+
+The event handling is basically the same as in Backbonejs, but in CubeViz there are two types of events: local and global events.
+
+A local one shows only in the view itself, but a global event is getting triggered by one of the views of the application and all registered views getting informed about that. That means, a view can trigger local events which are only acts in itself or trigger a global event. 
+
+To setup global event there are these functions, which are part of CubeViz_View_Abstract:
+* bindGlobalEvents
+* triggerGlobalEvent 
+
+Function *bindGlobalEvents* gets a list of objects, which specify the event name and the related event handler. Here an example:
+
+```
+this.bindGlobalEvents([
+   {
+      name:    "onStart_application",
+      handler: this.onStart_application
+   }
+]);
+```
+
+In this example bindGlobalEvents gets one object, which registers the function *onStart_application* of the related View for the global event *onStart_application*. Usually, you use the same name for event handler and event name.
+
+Internally, CubeViz attaches global events to the application instance using on-function of jQuery. Here the related code:
+
+```
+/*
+ *  event object example:
+ *  ---------------------
+ *  {
+       name:      onChange_visualizationName
+ *     handler:   function(event, data){...}
+ *  }
+ */
+$(self).on(event.name, $.proxy(event.handler, callee));
+```
+
+Using the proxy-function of jQuery enables to set the related view as callee. So if you are using the keyword *this* in the event handler, you will be located in the related view and so be able to use its functions. Altogether, there are only a handful functions which provide these event functionality but everything relies on jQuery functions such as $.on or $.off.
+
+TODO
+* overview from masterthesis
