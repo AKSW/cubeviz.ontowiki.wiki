@@ -6,16 +6,17 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 
 ## Our wikipages are structured as follows
 
-### Using CubeViz
-* [**How to use CubeViz**](https://github.com/AKSW/cubeviz.ontowiki/wiki/HowTo)
-* [**Supported browsers**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Supported-browsers)
-* [**Frequently asked questions (FAQ)**](https://github.com/AKSW/cubeviz.ontowiki/wiki/FAQ)
-
 ### Install, setup and upgrade
 * [**Requirements**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Requirements) - This component requires some particular software. Please read this section if you want to setup CubeViz or thinking about to upgrade it
+  * [**Supported browsers**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Supported-browsers)
 * [**Installation and configuration**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-setup-main)
 * [**Upgrade an existing installation**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/Upgrade-an-existing-installation) - Please read it in case you wanna upgrade your existing installation.
 * [**About releases**] (https://github.com/AKSW/cubeviz.ontowiki/wiki/About-releases) - It contains information about your major releases, whats new, new features, ... may have a look?
+
+### Using CubeViz
+* [**How to use CubeViz**](https://github.com/AKSW/cubeviz.ontowiki/wiki/HowTo)
+* [**Frequently asked questions (FAQ)**](https://github.com/AKSW/cubeviz.ontowiki/wiki/FAQ) - Answers to the most frequently asked questions
+* [**User interface documentation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-documentation) - Screenshots and descriptions about the user interface of CubeViz
 
 ## Customize CubeViz
 * [**Setup environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-environment)
