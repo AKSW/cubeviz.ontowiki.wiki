@@ -2,4 +2,4 @@ There different ways to install and setup CubeViz. Below a couple of links only 
 
 **Linux** 
   * [Installation by using a prepared archive](https://github.com/AKSW/cubeviz.ontowiki/wiki/Install-using-archive)
-  * [Quick install, for advanced users](https://github.com/AKSW/cubeviz.ontowiki/wiki/Install-and-Setup-for-Linux,-quick-and-advanced)
+  * [Quick install, for advanced users](https://github.com/AKSW/cubeviz.ontowiki/wiki/Installation-and-Setup-for-advanced-Linux-users)
