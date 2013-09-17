@@ -52,3 +52,15 @@ Its purpose is to provide you different points of view on the data. Additionally
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/Visualization.png)
 
 As mentioned before, a visualization is a certain point of view on the data. In CubeViz the visualization has the aspiration of given the user a new impression of his data selection, but honestly, that's rarely the case. However, the visualization is provided by two different libraries: [HighCharts](http://www.highcharts.com/products/highcharts) and [D3.js](http://d3js.org/). CubeViz was designed to enable the usage of any library as long as there is a proxy class, which connects the backend with the visualization itself. 
+
+### Legend
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/NewObservationList.png)
+
+The legend is a list of retrieved observations. For each observation it provides additional information, such as according dimension elements, and furthermore, sorting functions. Its main purpose is to help the user to explore the data directly. 
+
+After a huge update in version 1.0, it provides a couple of new functions. From now on, the list is organized as a table. Each column in the table represents one dimension, but the last one represents the measure itself. Each column is sortable as ascending and descending. CubeViz also displays information about the dimension elements itself.
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LineOfObservationListForValueAdaption.png)
+
+One of the new features since version 1.0 is, that you can directly change the measure value of an observation which instantaneously updates the visualization.
