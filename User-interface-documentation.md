@@ -71,7 +71,7 @@ As mentioned before, a visualization is a certain point of view on the data. In 
 
 The legend is a list of retrieved observations. For each observation it provides additional information, such as according dimension elements, and furthermore, sorting functions. Its main purpose is to help the user to explore the data directly. 
 
-After a huge update in version 1.0, it provides a couple of new functions. From now on, the list is organized as a table. Each column in the table represents one dimension, but the last one represents the measure itself. Each column is sortable as ascending and descending. CubeViz also displays information about the dimension elements itself.
+After a huge update in version 1.0, it provides a couple of new functions. From now on, the list is organized as a table. Each column in the table represents one dimension, but the last one represents the measure itself. Each column is sortable as ascending and descending. CubeViz also displays information about the dimension elements itself. For instance, in the measure column head you will see the minimum and maximum value. Another example is, that in each dimension related column you will see the number of available dimension elements and number of elements, which are really in use by the retrieved observations.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LineOfObservationListForValueAdaption.png)
 
