@@ -75,4 +75,4 @@ After a huge update in version 1.0, it provides a couple of new functions. From 
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LineOfObservationListForValueAdaption.png)
 
-One of the new features since version 1.0 is, that you can directly change the measure value of an observation which instantaneously updates the visualization.
+Furthermore, you can directly change the measure value of an observation which instantaneously updates the visualization. But you don't really change the original value but an additional temporary value will be stored next to the original one. CubeViz is able to recognize it and will display it instead of the original one.
