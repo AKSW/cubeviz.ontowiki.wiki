@@ -18,7 +18,7 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 * [**User interface documentation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-documentation) - Screenshots and descriptions about the user interface of CubeViz
 
 ## Customize CubeViz
-* [**Setup environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-environment)
+* [**Setup environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-environment) - This page describes what do you have to do to develop in CubeViz. It will introduce you to TypeScript and how do you can create your own adaptions to CubeViz.
 * [**About the user interface architecture**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture)
 * [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) - Description about all branches in use and their purpose.
 
