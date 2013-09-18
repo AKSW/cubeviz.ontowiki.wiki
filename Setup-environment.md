@@ -50,9 +50,9 @@ Usually its not required to add further TypeScript files. But you can add your o
   * typescript/src/ **View**
 * **Test.txt** - For test purpose only. It contains a couple of test cases for the user interface to execute directly in the browser using console.
 
-## Folder purposes
+### Folder purposes
 
-### Model Folder
+#### Model Folder
 
 It contains the business logic of CubeViz. It is divided into the folder CubeViz and DataCube, both providing different types of functions.
 
@@ -63,7 +63,7 @@ It contains the business logic of CubeViz. It is divided into the folder CubeViz
 
 **DataCube folder** contains elements which represent elements of the DataCube vocabulary. Each class contains functionality to interact with the PHP-backend using AJAX.  
 
-### View folder
+#### View folder
 
 It contains the views which represents certain parts of the user interface. It is divided into four folders, each groups views for a certain user interface area.
 
