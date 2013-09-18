@@ -53,7 +53,11 @@ There are four areas:
 
 ### Visualization selector
 
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ViszSelector.png)
+
 Its purpose is to provide you different points of view on the data. Additionally, you can adapt the visualization in a several ways, depending on the configuration. CubeViz shows only options which fits with the data selection, because available charts can visualize only data with a certain amount of multiple dimensions.
+
+The administrator of the site is able to set the mentioned configuration. To do that, he has to adapt the ChartConfig.js in the root folder of CubeViz. It is organized as JSON-Object and contains, apart from visualization configuration itself, image paths or set visualization classes for certain use cases with defined number of multiple dimensions.
 
 ### Visualization
 
