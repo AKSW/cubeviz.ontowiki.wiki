@@ -50,6 +50,27 @@ Usually its not required to add further TypeScript files. But you can add your o
   * typescript/src/ **View**
 * **Test.txt** - For test purpose only. It contains a couple of test cases for the user interface to execute directly in the browser using console.
 
+### Folder purposes
+
+#### Model Folder
+
+It contains the business logic of CubeViz. It is divided into the folder CubeViz and DataCube, both providing different types of functions.
+
+**CubeViz folder** contains classes to setup and run the application itself. Here is a list of the most important parts:
+* View and Application related classes, but _not_ the views itself
+* Setup and run Visualizations using foreign libraries such as HighCharts
+* some classes providing helpful tools
+
+**DataCube folder** contains elements which represent elements of the DataCube vocabulary. Each class contains functionality to interact with the PHP-backend using AJAX.  
+
+#### View folder
+
+It contains the views which represents certain parts of the user interface. It is divided into four folders, each groups views for a certain user interface area.
+
+* **CompareAction** - User interface to compare and merge data sets
+* **DataselectionModule** - Left sidebar, according to it there is the [DataselectionModule.php](https://github.com/AKSW/cubeviz.ontowiki/blob/master/DataselectionModule.php) in the root folder
+* **IndexAction** - Contains all views to build the exploration and visualization area
+
 ## Set context in doap.n3
 
 Your local [**doap.n3**](https://github.com/AKSW/cubeviz.ontowiki/blob/master/doap.n3-dist) contains the configuration for your CubeViz installation. As default, it contains the following line:
@@ -58,7 +79,7 @@ Your local [**doap.n3**](https://github.com/AKSW/cubeviz.ontowiki/blob/master/do
 :context "production"^^xsd:string ;
 ```
 
-The syntax of the file is [**Notation3**](http://en.wikipedia.org/wiki/Notation3). This line says that CubeViz runs in the **production** context. Which means, that there is **NO** console output and a couple of other things. In a nutshell: you hide as much as possible of the problems or warnings that may occur while using CubeViz.
+The syntax of the file is [**Notation3**](http://en.wikipedia.org/wiki/Notation3). This line says that CubeViz runs in the **production** context. Which means, that there is **NO** console output and a couple of other things. In a nutshell: CubeViz hidse as much as possible of the problems and warnings that may appear while using it.
 
 But as a developer you want to know such things. So, change the line to this one:
 
@@ -75,6 +96,10 @@ Object {data: Object, ui: Object, backend: Object}
 
 Its the application object for CubeViz and contains everything to make it run. For more information about this have a look [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture). 
 
-## PHP, Zend Framework and the backend
+## MVC related information (PHP, Zend)
 
 Because CubeViz is an extension of OntoWiki, the whole backend is written in PHP, using [Zend Framework](http://framework.zend.com/) (1.x).
+
+Related files are 
+* [CubevizController.php](https://github.com/AKSW/cubeviz.ontowiki/blob/master/CubevizController.php) - The heart of the backend which handles all the user input
+* [DataselectionModule.php](https://github.com/AKSW/cubeviz.ontowiki/blob/master/DataselectionModule.php) - Coordinates the interaction between the user an the data selection user interface

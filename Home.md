@@ -2,7 +2,6 @@
 CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube vocabulary which is the current state-of-the-art regarding the representation of statistical data in RDF. This vocabulary is compatible with SDMX and increasingly being adopted. Based on the Data Cube vocabulary, CubeViz is generating a facetted browsing widget that provides possibilities to interactivly filter observations which are to be visualized in charts. More detailed information about CubeViz can be found in the [**About**](https://github.com/AKSW/cubeviz.ontowiki/wiki/About-the-project) page.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.6_visualization.png)
-![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/v0.5_IndexActionScreenshot.png)
 
 ## Our wikipages are structured as follows
 
@@ -19,7 +18,7 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 * [**User interface documentation**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-documentation) - Screenshots and descriptions about the user interface of CubeViz
 
 ## Customize CubeViz
-* [**Setup environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-environment)
+* [**Setup environment**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Setup-environment) - This page describes what do you have to do to develop in CubeViz. It will introduce you to TypeScript and how do you can create your own adaptions to CubeViz.
 * [**About the user interface architecture**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture)
 * [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) - Description about all branches in use and their purpose.
 

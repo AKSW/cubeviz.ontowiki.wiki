@@ -30,6 +30,14 @@ These buttons helps you to do not get lost by sorting the elements and de-/selec
 
 Below the list of entries there are two button on the right side. The Cancel button closes the window without change the data selection, but the other one will update the data selection according to what you changed here.
 
+### About facet-oriented search
+
+Facet-oriented search means, that an user set filters (facets) and approximates his target step by step. This type of search does not limit you by set senseless restrictions, but let the data itself be the search mask. 
+
+The DataCube vocabulary provides a couple of possibilities to serve the facet-oriented approach. The first one are slices. A slice is a certain configuration of dimensions and their elements. CubeViz provides a slice selection in the left sidebar to enable their usage. 
+
+Another possibility is the selection of certain dimension elements, which is the usually approach. Based on the DataCube vocabulary, dimensions identify observations, which is similar to the URI-concept of RDF. So, by change the selection of dimension elements you directly change the collection of retrieved observations.
+
 ## Exploration and visualization area
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/UserInterfaceAreas.png)
@@ -45,10 +53,26 @@ There are four areas:
 
 ### Visualization selector
 
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ViszSelector.png)
+
 Its purpose is to provide you different points of view on the data. Additionally, you can adapt the visualization in a several ways, depending on the configuration. CubeViz shows only options which fits with the data selection, because available charts can visualize only data with a certain amount of multiple dimensions.
+
+The administrator of the site is able to set the mentioned configuration. To do that, he has to adapt the ChartConfig.js in the root folder of CubeViz. It is organized as JSON-Object and contains, apart from visualization configuration itself, image paths or set visualization classes for certain use cases with defined number of multiple dimensions.
 
 ### Visualization
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/Visualization.png)
 
 As mentioned before, a visualization is a certain point of view on the data. In CubeViz the visualization has the aspiration of given the user a new impression of his data selection, but honestly, that's rarely the case. However, the visualization is provided by two different libraries: [HighCharts](http://www.highcharts.com/products/highcharts) and [D3.js](http://d3js.org/). CubeViz was designed to enable the usage of any library as long as there is a proxy class, which connects the backend with the visualization itself. 
+
+### Legend
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/NewObservationList.png)
+
+The legend is a list of retrieved observations. For each observation it provides additional information, such as according dimension elements, and furthermore, sorting functions. Its main purpose is to help the user to explore the data directly. 
+
+After a huge update in version 1.0, it provides a couple of new functions. From now on, the list is organized as a table. Each column in the table represents one dimension, but the last one represents the measure itself. Each column is sortable as ascending and descending. CubeViz also displays information about the dimension elements itself. For instance, in the measure column head you will see the minimum and maximum value. Another example is, that in each dimension related column you will see the number of available dimension elements and number of elements, which are really in use by the retrieved observations.
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LineOfObservationListForValueAdaption.png)
+
+Furthermore, you can directly change the measure value of an observation which instantaneously updates the visualization. But you don't really change the original value but an additional temporary value will be stored next to the original one. CubeViz is able to recognize it and will display it instead of the original one.
