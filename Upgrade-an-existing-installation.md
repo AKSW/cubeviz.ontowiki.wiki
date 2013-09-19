@@ -15,7 +15,7 @@ Major points for incompatibilities:
   * **getobservationsAction** is now able to load all observations of a given data set
     * adapt it, so its not just limit to use dataHash
   * **savecontenttofileAction** has new parameter **useObservations**, to force CubeViz to use the existing observations instead of asking the database for new ones; this enables the use of artificial merged DataCubes 
-  *  
+  * rename **exportdataselectionAction** to **exportAction**; furthermore it was adapt to provide merged DataCubes which uses the export URI in their URI
 
 * **added:**
   * **getnumberofobservationsAction** to get all observations of a given dataset
@@ -30,10 +30,57 @@ Major points for incompatibilities:
 * **added:**
   * 
 
+#### rename DataSelectionExporter.php to Exporter.php
+
+* **changed:**
+  * adapt URI's to:
+    * cubeviz/export/**dataselection**
+    * cubeviz/export/**datacube**
+
 
 ### TypeScript (frontend)
 
-#### DataCube_Observation
+* **added:**
+  * cubeVizApp._.data.**settings**.**synchronizeWithStore** to forbid CubeViz to query the database; it has to use what is already in the given DataCube
+
+#### Configuration_Link.ts
+
+* **changed:**
+  * **save** function divided into **saveData** and **saveUI**
+    * no type parameter
+  * **write** adapted: it writes the given content without that URI generation stuff
+    * it gets the hash as parameter from now on
+
+#### CubeViz_Collection.ts
+
+* **changed:**
+  * **add** allows to ignore key
+
+* **added:**
+  * **getElementValues** return all valid values of all elements in a list
+
+
+#### CubeViz_Visualization_Controller.ts
+
+* **changed:**
+  * extend **getVisualizationType** to be able to load and check for D3js library classes
+
+* **added:**
+  * **getDefaultChartConfig** to load a valid config for a given chart
+
+
+#### CubeViz_Visualization_D3Js_CirclePacking.ts (new)
+
+* the first new visualization of the D3js library
+
+
+#### DataCube_Component.ts
+
+* **added:**
+  * **findDimensionElement** to return the element whose URI fits with a given one
+
+
+#### DataCube_Observation.ts
 
 * **changed:**
   * **loadAll**: parameter **dsUri** added
@@ -41,8 +88,36 @@ Major points for incompatibilities:
 * **added:**
   * **loadNumberOfObservations** to load, maximum 1000, observations of a given dataset; it uses the _getnumberofobservationsAction_ of CubevizController.php, which is also new
   * **parseValue** static function, to parse the measure value safely, without throwing exception or something like that; adapt related code parts to use this function from now on
+  * **getUsedDimensionElementUri** to get the number how many dimension elements are used by retrieved observations
 
-#### Visualization_HighCharts_Chart
+
+#### View_DataSelectionModule_Footer.ts
+
+* **changed:**
+  * change it to gather an updated dataHash before showing a share-link to enable remembering adapted values by user
+
+
+#### View_IndexAction_Legend.ts
+
+* **changed:**
+  * **displayRetrievedObservations** creates a table with a lot of cool new fancy stuff
+
+* **added:**
+  * **sortDimensionsAscOrDesc** and **sortMeasureAscOrDesc** to replace the removed functions which did that in the past
+  * **onDblClick_measureTd** to handle double clicks on a measure value; it enables to temporary change the value and adapt the visualization, but the original value is still available
+
+* **removed:**
+  * **generateList** function
+  * **onClick_sortAsc** and **onClick_sortDesc**
+  * **sortByTitle** and **sortByValue**
+
+#### View_IndexAction_Visualization.ts
+
+* **changed:**
+  * adapt render-function to enable the usage of different visualization libraries, not only HighCharts
+  *
+
+#### Visualization_HighCharts_Chart.ts
 
 * **added:**
   * **setTooltip** to show the dimension labels and measure label; furthermore use underscorejs.string's numberFormat-function to create uniformly look for all measure values
