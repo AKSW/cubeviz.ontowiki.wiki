@@ -6,9 +6,13 @@ This release is the result of the [master thesis](https://github.com/k00ni/maste
 
 ### Compare User Interface
 
+The Compare user interface provides an overview about two previously selected data sets. There are several statistics about the measure values and general information about the contained DataCube information itself. Additionally, below this screen there is an area for value normalization and clustering too. The first one means, that you be able to adapt the values of all observations by set a specific formula. The last one is a certain user interface to manually create clusters of the measure values.
+
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/compareActionScreenshot.png)
 
 ### New Observation List (Legend)
+
+Improved sort functionality, more information and and the possibility to temporary change measure values are just a few of the new features. The data selection part of the legend was also reworked.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/NewObservationList.png)
 
