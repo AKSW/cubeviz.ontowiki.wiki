@@ -27,8 +27,6 @@ Major points for incompatibilities:
     * selected dimensions are **optional**
     * maximum limit of observations is **500**
 
-* **added:**
-  * 
 
 #### rename DataSelectionExporter.php to Exporter.php
 
