@@ -4,6 +4,49 @@ Major points for incompatibilities:
 * **ChartConfig.js** - It contains the configuration of your visualizations, structured as a huge JSON object.
 * **API** - We provide an API to compute Data Cube information (query data store, create result structures, make AJAXs) and visualizations. You can differentiate the API into a PHP- and a TypeScript one.
 
+## Upgrade from _0.9_ to _1.0_
+
+### PHP (backend)
+
+#### CubevizController.php
+
+* **changed:**
+  * **getcomponentsAction** also provides attributes from now on, not just dimensions and measures
+  * **getobservationsAction** is now able to load all observations of a given data set
+    * adapt it, so its not just limit to use dataHash
+  * **savecontenttofileAction** has new parameter **useObservations**, to force CubeViz to use the existing observations instead of asking the database for new ones; this enables the use of artificial merged DataCubes 
+  *  
+
+* **added:**
+  * **getnumberofobservationsAction** to get all observations of a given dataset
+
+#### DataCube_Query.php
+
+* **changed:**
+  * **getObservations**
+    * selected dimensions are **optional**
+    * maximum limit of observations is **500**
+
+* **added:**
+  * 
+
+
+### TypeScript (frontend)
+
+#### DataCube_Observation
+
+* **changed:**
+  * **loadAll**: parameter **dsUri** added
+
+* **added:**
+  * **loadNumberOfObservations** to load, maximum 1000, observations of a given dataset; it uses the _getnumberofobservationsAction_ of CubevizController.php, which is also new
+  * **parseValue** static function, to parse the measure value safely, without throwing exception or something like that; adapt related code parts to use this function from now on
+
+#### Visualization_HighCharts_Chart
+
+* **added:**
+  * **setTooltip** to show the dimension labels and measure label; furthermore use underscorejs.string's numberFormat-function to create uniformly look for all measure values
+
 ## Upgrade from _0.8_ to _0.9_
 
 #### OntoWiki
