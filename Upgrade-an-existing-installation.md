@@ -52,7 +52,7 @@ Major points for incompatibilities:
 #### CubeViz_Collection.ts
 
 * **changed:**
-  * **add** allows to ignore key
+  * **add** function allows to ignore key
 
 * **added:**
   * **getElementValues** return all valid values of all elements in a list
