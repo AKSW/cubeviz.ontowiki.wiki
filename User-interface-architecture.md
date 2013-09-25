@@ -103,3 +103,14 @@ View related files are located under: **View/DataSelectionModule**. The left sid
 * Footer.ts
 
 Related models are located under **Model/DataCube**, in case you wanna handle DataCube elements. The Views heavily rely on these classes. The files under **Model/CubeViz** are not really important, except the View_Abstract and View_Application.
+
+### IndexAction: Visualization and Exploration
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/screenIndexActionv1.0.png)
+
+The folder indexAction contains all related files for Visualization, Exploration and Visualization Selector. Additionally it also has the header and export area. The related files are named by the mentioned elements:
+* ExportArea.ts
+* Header.ts
+* Legend.ts
+* Visualization.ts
+* VisualizationSelector.ts
