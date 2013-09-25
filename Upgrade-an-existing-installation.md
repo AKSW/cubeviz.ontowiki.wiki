@@ -32,8 +32,8 @@ Major points for incompatibilities:
 
 * **changed:**
   * adapt URI's to:
-    * cubeviz/export/**dataselection**
-    * cubeviz/export/**datacube**
+    * cubeviz/export/ **dataselection**
+    * cubeviz/export/ **datacube**
 
 
 ### TypeScript (frontend)
