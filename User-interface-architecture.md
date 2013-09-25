@@ -84,3 +84,22 @@ Using the proxy-function of jQuery enables to set the related view as callee. So
 The following illustration shows how the event system and view interaction works. The example is based on the left sidebar. You see a list of six views which are together the dataselection module. That module is represented by an application instance, which manages these six views. In the example illustration, the event onChange_selectedDS was triggered using function [triggerGlobalEvent](https://github.com/AKSW/cubeviz.ontowiki/blob/master/typescript/src/Model/CubeViz/View/Abstract.ts#L122). First the event was triggered and afterwards, the application calls the event handler for all registered views. This will result in a full reload of the left sidebar.
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ApplicationViewInteraction.png)
+
+
+## TypeScript: File and folder structure
+
+In this section we introduce you into the TypeScript file and folder structure of CubeViz and their purpose. The root folder is located under [**typescript/src**](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src).
+
+### Left Sidebar
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/LeftSidebar.png)
+
+View related files are located under: **View/DataSelectionModule**. The left sidebar consists of the following files (sort by view order):
+* DataSet.ts
+* Slice.ts
+* Attribute.ts
+* Measure.ts
+* Component.ts
+* Footer.ts
+
+Related models are located under **Model/DataCube**, in case you wanna handle DataCube elements. The Views heavily rely on these classes. The files under **Model/CubeViz** are not really important, except the View_Abstract and View_Application.
