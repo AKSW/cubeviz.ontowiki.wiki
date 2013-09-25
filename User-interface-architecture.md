@@ -108,9 +108,15 @@ Related models are located under **Model/DataCube**, in case you wanna handle Da
 
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/screenIndexActionv1.0.png)
 
-The folder indexAction contains all related files for Visualization, Exploration and Visualization Selector. Additionally it also has the header and export area. The related files are named by the mentioned elements:
+The folder **indexAction** contains all related files for Visualization, Exploration and Visualization Selector. Additionally it also has the header and export area. The related files are named by the mentioned user interface parts:
 * ExportArea.ts
 * Header.ts
 * Legend.ts
 * Visualization.ts
 * VisualizationSelector.ts
+
+The visualization part heavily relies on the classes located in **Model/CubeViz/Visualization**, because they provide functions to prepare retrieved information and setup adequate visualizations. CubeViz in version 1.0 supports HighCharts and D3js as visualization libraries. Related files are located under:
+* **D3js**: folder Model/CubeViz/Visualization/D3js 
+* **HighCharts**: folder Model/CubeViz/Visualization/HighCharts
+
+The structure of the HighCharts folder differs from D3js, because in D3js there is one class to handle everything. But in HighCharts there is the class **Chart.ts** and every other classes is derived from it. It  provides the main functionality and some other classes adapt it, even its barely. For instance, **Pie.ts** has a  different way to prepare the data.
