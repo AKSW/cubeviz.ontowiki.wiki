@@ -120,3 +120,23 @@ The visualization part heavily relies on the classes located in **Model/CubeViz/
 * **HighCharts**: folder Model/CubeViz/Visualization/HighCharts
 
 The structure of the HighCharts folder differs from D3js, because in D3js there is one class to handle everything. But in HighCharts there is the class **Chart.ts** and every other classes is derived from it. It  provides the main functionality and some other classes adapt it, even its barely. For instance, **Pie.ts** has a  different way to prepare the data.
+
+
+### CompareAction: Compare data sets and generate clusters
+
+![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/compareActionScreenshot.png)
+
+Related files are located in folder **CompareAction**. They are:
+* DatasetSelection.ts
+* DimensionOverview.ts
+* GeneralDatasetInformation.ts
+* MeasureAndAttributeInformation.ts
+* ModelSelection.ts
+* VisualizationSetup.ts
+
+File **VisualizationSetup.ts** is the center of the generation of merged DataCubes. The files **Model**- and **DatasetSelection.ts** only handles the selection of a two models and data sets. And the files **GeneralDatasetInformation.ts** and **MeasureAndAttributeInformation.ts** display information about DataCube-elements and statistical information about the values itself.
+
+The following file
+* ClusterVisualization.ts
+
+is a little bit different, because it creates an artificial DataCube to visualize clusters. 
