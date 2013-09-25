@@ -22,7 +22,7 @@ CubeViz is a facetted browser for statistical data utilizing the RDF Data Cube v
 * [**About the user interface architecture**](https://github.com/AKSW/cubeviz.ontowiki/wiki/User-interface-architecture)
 * [**Repository layout**](https://github.com/AKSW/cubeviz.ontowiki/wiki/Repository-layout) - Description about all branches in use and their purpose.
 
-## Demo
+## Wanna play? Try the Demo - Installation
 A live demo is already online: **http://cubeviz.aksw.org/**
  
 To receive a chart visualization, please select first the model (http://data.lod2.eu/scoreboard/) on the left sidebar. Then the CubeViz selection Box start which give you the ability to select a set of structural elements. After the selection, please click the select data button which returns the relevant observations visualized as a chart.
