@@ -6,6 +6,10 @@ Major points for incompatibilities:
 
 ## Upgrade from _0.9_ to _1.0_
 
+### doap.n3-dist
+
+* **Added**: **dimensionElementLimit** - Limit the number of dimension elements in the selection window. Affects indirectly the number of possible observation! The lower the better the performance. Default: 100
+
 ### PHP (backend)
 
 #### CubevizController.php
