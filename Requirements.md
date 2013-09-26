@@ -11,5 +11,3 @@ CubeViz component is part of the OntoWiki project, so it has the same requiremen
  * Virtuoso Opensource Version **6.1.4** *(and higher)* or MySQL **5.1** as database backend
  * Webserver (for instance **Apache2, nginx or lighttp**), we prefer Apache2 on Ubuntu 12.04
  * PHP **5.2** (and higher)
-
-A detailed description how to install and setup required software (for the moment only Ubuntu), please have a look in [here](https://github.com/AKSW/cubeviz.ontowiki/wiki/Install-and-Setup-for-Ubuntu-12.04).
