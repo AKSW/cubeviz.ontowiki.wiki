@@ -8,7 +8,7 @@ Major points for incompatibilities:
 
 ### doap.n3-dist
 
-* **Added**: **dimensionElementLimit** - Limit the number of dimension elements in the selection window. Affects indirectly the number of possible observation! The lower the better the performance. Default: 100
+* **Added**: **dimensionElementLimit** - Limit the number of dimension elements in the selection window. Affects indirectly the number of possible observation! The lower the number is, the better the performance. Default: 100
 
 ### PHP (backend)
 
