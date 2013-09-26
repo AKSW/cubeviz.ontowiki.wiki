@@ -86,9 +86,9 @@ The following illustration shows how the event system and view interaction works
 ![](https://raw.github.com/wiki/AKSW/cubeviz.ontowiki/images/ApplicationViewInteraction.png)
 
 
-## TypeScript: File and folder structure
+## TypeScript and Frontend: File and folder structure
 
-In this section we introduce you into the TypeScript file and folder structure of CubeViz and their purpose. The root folder is located under [**typescript/src**](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src).
+In this section we introduce you into the TypeScript file and folder structure of CubeViz and their purpose. The root folder is located under [**typescript/src**](https://github.com/AKSW/cubeviz.ontowiki/tree/master/typescript/src). Furthermore introducing the according frontend file which contains the HTML.
 
 ### Left Sidebar
 
@@ -103,6 +103,9 @@ View related files are located under: **View/DataSelectionModule**. The left sid
 * Footer.ts
 
 Related models are located under **Model/DataCube**, in case you wanna handle DataCube elements. The Views heavily rely on these classes. The files under **Model/CubeViz** are not really important, except the View_Abstract and View_Application.
+
+According template file containing HTML:
+* public/templates/cubeviz/DataselectionModule.phtml
 
 ### IndexAction: Visualization and Exploration
 
@@ -120,6 +123,9 @@ The visualization part heavily relies on the classes located in **Model/CubeViz/
 * **HighCharts**: folder Model/CubeViz/Visualization/HighCharts
 
 The structure of the HighCharts folder differs from D3js, because in D3js there is one class to handle everything. But in HighCharts there is the class **Chart.ts** and every other classes is derived from it. It  provides the main functionality and some other classes adapt it, even its barely. For instance, **Pie.ts** has a  different way to prepare the data.
+
+According template file containing HTML:
+* public/templates/cubeviz/index.phtml
 
 
 ### CompareAction: Compare data sets and generate clusters
@@ -140,3 +146,6 @@ The following file
 * ClusterVisualization.ts
 
 is a little bit different, because it creates an artificial DataCube to visualize clusters. 
+
+According template file containing HTML:
+* public/templates/cubeviz/compare.phtml
