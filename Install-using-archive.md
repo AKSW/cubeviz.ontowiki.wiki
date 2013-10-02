@@ -10,7 +10,7 @@ The following introductions assume that you have a running OntoWiki.
 
 ### Download archive
 
-Please have a look into our [release page](https://github.com/AKSW/cubeviz.ontowiki/releases) and grab the latest version. Each release has a couple of buttons at the bottom, which leads to different kinds of archives. Now, only buttons with *cubeviz* in it are relevant, for instance release [0.9](https://github.com/AKSW/cubeviz.ontowiki/releases/tag/0.9) which provides [this archive](https://github.com/AKSW/cubeviz.ontowiki/releases/download/0.9/cubeviz.tar.gz).
+Please have a look into our [release page](https://github.com/AKSW/cubeviz.ontowiki/releases) and grab the latest version. Each release has a couple of buttons at the bottom, which leads to different kinds of archives. Only buttons with *cubeviz* in it are relevant, for instance release [1.0](https://github.com/AKSW/cubeviz.ontowiki/releases/tag/1.0) which provides [this archive](https://github.com/AKSW/cubeviz.ontowiki/releases/download/1.0/cubeviz.tar.gz).
 
 Download the related archive to the chosen release and unpack it. Now you should see a couple of files and folders, such as:
 
