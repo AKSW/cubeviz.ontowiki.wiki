@@ -8,7 +8,7 @@ CubeViz component is part of the OntoWiki project, so it has the same requiremen
    * [**OntoWiki 0.9.10**](https://github.com/AKSW/OntoWiki/tree/release/0.9.10) *(and higher)* and [**Erfurt 1.6**](https://github.com/AKSW/Erfurt/releases/tag/v1.6) *(and higher)* for [**CubeViz v0.9**](https://github.com/AKSW/cubeviz.ontowiki/tree/v0.9) and [**CubeViz v1.0**](https://github.com/AKSW/cubeviz.ontowiki/tree/v1.0)
    * [**OntoWiki 0.9.7**](https://github.com/AKSW/OntoWiki/tree/release/0.9.7) *(and higher)* for [**CubeViz v0.6**](https://github.com/AKSW/cubeviz.ontowiki/tree/v0.6) *(and higher)*
    * [**OntoWiki 0.9.6**](https://github.com/AKSW/OntoWiki/tree/16edcca87737dc4af93d593326e527cf896bedf1) for [**CubeViz v0.5**](https://github.com/AKSW/cubeviz.ontowiki/tree/v0.5)
-   * be sure, that your OntoWiki has cache enabled! (config.ini in the root folder of OntoWiki)
+   * be sure, that your OntoWiki has **cache enabled**! (look into config.ini in the root folder of OntoWiki)
  * Virtuoso Opensource Version **6.1.4** *(and higher)* or MySQL **5.1** as database backend
  * Webserver (for instance **Apache2, nginx or lighttp**), we prefer Apache2 on Ubuntu 12.04
  * PHP **5.2** (and higher)
