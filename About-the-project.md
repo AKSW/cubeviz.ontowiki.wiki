@@ -16,6 +16,6 @@ CubeViz is being developed by the following members of [AKSW (Agile Knowledge En
 
 * [**Michael Martin**](http://aksw.org/MichaelMartin.html) (Principle Contact / Maintainer)
 * [**Konrad Abicht**](http://www.github.com/k00ni) (formerly Development, User Interface)
-* [**Ivan Ermilov**](http://aksw.org/IvanErmilov.html) (Development)
+* [**Ivan Ermilov**](http://aksw.org/IvanErmilov.html) (formerly Development)
 
 Further information about it can be found [here](http://aksw.org/Projects/CubeViz.html). AKSW is hosted by the Chair of [Business Information Systems (BIS)](http://bis.informatik.uni-leipzig.de/) of the [Institute of Computer Science (IfI)](http://www.informatik.uni-leipzig.de/ifi/startseite.html) / [University of Leipzig](http://www.uni-leipzig.de) as well as the [Institute for Applied Informatics (InfAI)](http://www.infai.org/).
